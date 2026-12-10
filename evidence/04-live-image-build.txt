@@ -1,0 +1,31 @@
+native-shell-retry.log
+E: Failed getting release file https://deb.debian.org/debian/dists/trixie/Release
+E: An unexpected failure occurred, exiting...
+
+native-bootstrap-diagnosis.log
+rosetta error: Unable to open /proc/self/exe: 2
+rosetta error: Unable to open /proc/self/exe: 2
++ printf 'Bare target result: %s\n' 133
+Bare target result: 133
+rosetta error: Unable to open /proc/self/exe: 2
+
+native-iso-fresh.log
+I: Base system installed successfully.
+
+native-iso-image.log
+Setting up i965-va-driver:amd64 (2.4.1+dfsg1-2) ...
+Setting up libmutter-16-0:amd64 (48.7-0+deb13u1+surface1) ...
+Setting up gnome-shell (48.7-0+deb13u2+surface1) ...
+Setting up gdm3 (48.0-2) ...
+P: Executing hook config/hooks/live/0990-surface-verify.hook.chroot...
+
+native-iso-finalize.log
+P: Installer stage completed
+P: Preparing squashfs image...
+ISO image produced: 672632 sectors
+P: Binary stage completed
+
+native-account-fix.log
+Setting up user-setup (1.107) ...
+ISO image produced: 674624 sectors
+

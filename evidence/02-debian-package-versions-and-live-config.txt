@@ -1,0 +1,22 @@
+mutter:
+  Candidate: 48.7-0+deb13u1
+gnome-shell:
+  Candidate: 48.7-0+deb13u2
+gnome-settings-daemon:
+  Candidate: 48.1-1
+libmutter-16-0:
+  Candidate: 48.7-0+deb13u1
+gir1.2-mutter-16:
+  Candidate: 48.7-0+deb13u1
+firefox-esr:
+  Candidate: 153.9.0esr-1~deb13u1
+gjs:
+  Candidate: 1.82.3-1
+libdisplay-info2:
+  Candidate: 0.2.0-2
+
+P: Creating config tree for a debian/trixie/amd64 system
+config/binary:LB_BOOTLOADERS="syslinux grub-efi"
+config/binary:LB_DEBIAN_INSTALLER="live"
+config/binary:LB_UEFI_SECURE_BOOT="auto"
+config/bootstrap:LB_ARCHITECTURE="amd64"

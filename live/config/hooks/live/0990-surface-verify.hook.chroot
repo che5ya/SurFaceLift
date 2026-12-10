@@ -1,0 +1,17 @@
+#!/bin/sh
+# SPDX-License-Identifier: GPL-2.0-or-later
+set -eu
+glib-compile-schemas --strict /usr/share/glib-2.0/schemas
+while read -r package expected; do
+    actual=$(dpkg-query -W -f='${Version}' "$package")
+    if [ "$actual" != "$expected" ]; then
+        echo "$package: expected $expected, found $actual" >&2
+        exit 1
+    fi
+done < /usr/share/doc/surface-gnome-mobile/versions
+test -e /usr/lib/firmware/mrvl/usb8797_uapsta.bin ||     test -e /usr/lib/firmware/mrvl/usb8797_uapsta.bin.zst ||     test -e /usr/lib/firmware/mrvl/usb8797_uapsta.bin.xz
+test -e /usr/lib/x86_64-linux-gnu/dri/i965_drv_video.so
+test -e /usr/share/wayland-sessions/gnome.desktop
+test -x /usr/lib/user-setup/user-setup-apply
+test "$(gsettings get org.gnome.shell force-mobile-layout)" = true
+dpkg-query -W -f='${binary:Package} ${Version}\n' | sort > /usr/share/doc/surface-gnome-mobile/iso-packages.txt

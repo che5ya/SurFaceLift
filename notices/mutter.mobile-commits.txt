@@ -1,0 +1,334 @@
+d6005b539ca42905dfaf1c3854540a559332b78e Michel Dänzer <mdaenzer@redhat.com>
+    kms/impl-device: Always catch pending KMS update in _schedule_process
+a355f68d347830ab1dc8fba0bf409dd0aaf2804d Michel Dänzer <mdaenzer@redhat.com>
+    Revert "onscreen/native: Account for all posted frames"
+7b06ec15564def94bedf4330638da436aae1b822 Daniel van Vugt <daniel.van.vugt@canonical.com>
+    tests: Raise the timeout on monitor-unit from 1 minute to 5 minutes
+7c86b76caf3d1d28fb356bd8f2ae2a3be6c0adc0 Florian Müllner <fmuellner@gnome.org>
+    Revert "ci: Disable sysext temporarily"
+9a1fa7e13b5feefb76902287ae7ca2554d18cf15 Florian Müllner <fmuellner@gnome.org>
+    Revert "ci: Disable container building temporarily"
+48f0ae85fc9e11ab1276eef674e7a28cb74126fd Florian Müllner <fmuellner@gnome.org>
+    frames: Ignore GdkX11 deprecations
+d6d770bfb9e2d5abde3546cffbcab12c46c92232 Florian Müllner <fmuellner@gnome.org>
+    test-client: Ignore GdkX11 deprecations
+4d0155845342756a291a3674553f01e009ebdd25 Orko Garai <orko@igalia.com>
+    Fix mutter crash from should_constraint_be_enabled()
+8aab33d49a442688c03a4e825a13706036c802b0 Carlos Garnacho <carlosg@gnome.org>
+    tests: Disconnect dangling signal handlers
+441dee4ff4f70bb02a31a796bba9f8fc7280e2bb Jan Alexander Steffens (heftig) <heftig@archlinux.org>
+    cursor: Move sprite preparation into sprite classes
+c4b0e2e93307baa6d53ddeb142f78256a49f33ea Sebastian Wick <sebastian.wick@redhat.com>
+    wayland: Allow changing from a cursor shape to a NULL surface
+d8b59c3182f422fc18be07d5dd48701390d1ce6c Sebastian Wick <sebastian.wick@redhat.com>
+    kms/impl-device/simple: Add support for KMS blobs
+db6d80950215ce717cd21bf52825a65da78692d6 Sebastian Wick <sebastian.wick@redhat.com>
+    kms/impl-device/simple: Add support for missing KMS properties
+80872c583e51b64f019c251fea0b849f912b3f9b Sebastian Wick <sebastian.wick@redhat.com>
+    kms/device: Add SUPPORTS_COLOR_MODES flag and use it to guard HDR/color
+3d25b0c53d7a4488ffa9eac8db0eb867a88d471c Carlos Garnacho <carlosg@gnome.org>
+    wayland: Fix thinko in shape protocol implementation with tablet tools
+95b112c64bdd7c277323ae37d41b70980bda5804 Carlos Garnacho <carlosg@gnome.org>
+    wayland: Fix thinko in cursor_shape_manager.get_tablet_tool_v2
+90fb3d53a3b10513a860710364784544f0705cc6 Michel Dänzer <mdaenzer@redhat.com>
+    wayland: Bail early if cursor shape doesn't change
+67c0180bac0f73bdf0089f59e5c0314ddda075a8 Jonas Ådahl <jadahl@gmail.com>
+    monitor-config-utils: Add monitors config copy function
+0eacf0e7834b02add6779002c890891e223e4f0b Jonas Ådahl <jadahl@gmail.com>
+    monitor: Add helper to check whether a color mode is supported
+66eb80120c9b117a509faf9c824304e7f839f179 Jonas Ådahl <jadahl@gmail.com>
+    monitor-manager: Split out helper to check monitor availability
+53c9e9e99bdf2417a2c0eb7e90decb2f73616649 Jonas Ådahl <jadahl@gmail.com>
+    monitor-manager: Don't apply configurations with unsupported color modes
+2c2051abdaa173dbc0e6fba170baaeb117c673a4 Jonas Ådahl <jadahl@gmail.com>
+    clutter/frame-clock: Set frame clock state via helper
+39037b23c932f1605b727132862b037bec013088 Jonas Ådahl <jadahl@gmail.com>
+    clutter/frame-clock: Add more debug logging
+631c2edde3cac671a57e5cbdd9340bdb592acea4 Jonas Ådahl <jadahl@gmail.com>
+    onscreen/native: Include connector in some debug logs
+df7ac5b0a385c2ef778980973b5d160ff1126fae Jonas Ådahl <jadahl@gmail.com>
+    onscreen/native: Account for all posted frames
+580fe49a784dfd4abc980c620822bc293f5167f8 Jonas Ådahl <jadahl@gmail.com>
+    Revert "kms/impl-device: Always catch pending KMS update in _schedule_process"
+63b0ab546832915fd0b87d94933c32e96c215649 Jonas Ådahl <jadahl@gmail.com>
+    clutter/frame-clock: Don't accidentally reschedule-now
+e6baec3fbaff7da5d88b791106c826610f34e4c1 Carlos Garnacho <carlosg@gnome.org>
+    compositor: Ensure to freeze DnD surface actor during failed animation
+e06a680f32cecd54897ac0697dcdc201afccac65 Michel Dänzer <mdaenzer@redhat.com>
+    wayland: Refactor handle_release_points helper out of _dec_use_count
+9d18ebccd16e66c67f555ec9f5b87c2100eeb03c Michel Dänzer <mdaenzer@redhat.com>
+    wayland: Handle NULL backend in handle_release_points
+3f1b9bbb34456d3fa9127f5552fa6dd5ef1c2d61 Jonas Ådahl <jadahl@gmail.com>
+    seat-impl: Split initialization in two steps
+f6b2c4c587e4f5be72096ce2abe3fd91dc8682e3 Jonas Ådahl <jadahl@gmail.com>
+    dbus-templates/logind: Open fds as nonblocking
+cecdf33a4478b4ebb609e61243b721a32aa9170f Jonas Ådahl <jadahl@gmail.com>
+    tests: Add uinput based virtual input device factory method
+32238a526bd92ca98b7e59857bc6cfc4eb4324ff Jonas Ådahl <jadahl@gmail.com>
+    tests/utils: Add helper to wait for stage update
+94b12ab17dd1d649ca757aa8430640c995b7e2bd Jonas Ådahl <jadahl@gmail.com>
+    tests: Add a11y mouse keys test
+28c7e6f3d37a1578d3c2b663bf79c09a9f505cd8 Daniel van Vugt <daniel.van.vugt@canonical.com>
+    cursor-renderer/native: Handle when kms_cursor_manager is NULL
+7895d973edf4aa3ef8d9d6987ece4f694d6a9686 Sebastian Wick <sebastian.wick@redhat.com>
+    backends/cursor: Propagate cursor theme and size pref changes
+626d5642d13299403c4bd7c87147395ef435faf9 Sebastian Wick <sebastian.wick@redhat.com>
+    cursor-sprite/xcursor: Add a cache for the XCursor images
+26bd6aa6a60c59b19f7ffc0fde0dada475dd3540 Michel Dänzer <mdaenzer@redhat.com>
+    wayland: Cache sprite for current cursor shape
+dd10fc1182afa2af1e40b849698b89b8385454a8 Michel Dänzer <mdaenzer@redhat.com>
+    wayland: Bail early if tablet tool cursor shape doesn't change
+2f30fd99a7be3f23628432f4f2c836d60fedfdc2 Michel Dänzer <mdaenzer@redhat.com>
+    wayland: Cache sprite for current tablet tool cursor shape
+16fc21bed0c5b0ba4aac93238692e4ebb61db61b Michel Dänzer <mdaenzer@redhat.com>
+    wayland: Don't take & drop sprite reference in _update_cursor_surface
+4b2db6e045f1df6be30793bc9f721225cb2e67d9 Jonas Ådahl <jadahl@gmail.com>
+    onscreen/native: Rename "swap_drm_fb()" function
+523d18b2535e11e21063f0f4e7d533098d7be3cb Jonas Ådahl <jadahl@gmail.com>
+    onscreen/native: Also promote posted frame in ready callback
+2ec3e37eb91347637fa6b3d03ae61dca8a33e7be Jonas Dreßler <verdre@v0yd.nl>
+    clutter: Introduce ClutterPressGesture
+3674d2f81155c9c73f62a768c83bf8fb0530240a Jonas Dreßler <verdre@v0yd.nl>
+    clutter: Introduce ClutterClickGesture for recognizing clicks
+c0e92a5696fcf6015be7b3e6ce0a28d5c565904a Jonas Dreßler <verdre@v0yd.nl>
+    clutter: Add ClutterLongPressGesture for recognizing long presses
+4278f5190c78feda7e4f7e020c4167580a16d518 Jonas Dreßler <verdre@v0yd.nl>
+    clutter: Introduce ClutterPanGesture for recognizing pan gestures
+a5491501c80f9fb6de5c82be3f9c90094963c76e Jonas Dreßler <verdre@v0yd.nl>
+    gesture-tracker: Port to new gesture actions
+f6fa231ae5dbd236c026cc92e0b06d359739223f Jonas Dreßler <verdre@v0yd.nl>
+    clutter: Remove rotate, zoom and swipe actions
+1b9dd695da2585855e68485f971f06fcd25e3f77 Jonas Dreßler <verdre@v0yd.nl>
+    clutter: Remove ClutterGestureAction
+837c1149b7dc416b15f90ef8c4eb54be88c996ab Jonas Dreßler <verdre@v0yd.nl>
+    tests/clutter/conform: Add more tests for gestures
+019bf0af7cdffc71cddde6ad129d0baa164a8c85 Jonas Dreßler <verdre@v0yd.nl>
+    stage: Emit crossings even when actor event delivery was stopped
+671e57ae44cd9daf103c29e53407aa7398721e89 Jonas Dreßler <verdre@v0yd.nl>
+    clutter: Allow manually inserting actors into the event emission tree
+ddcb876a099c5aac87366a2be1d94f495c79b3d5 Jonas Dreßler <verdre@v0yd.nl>
+    clutter/stage: Wait longer with destroying the implicit grab entries
+9d27a7eef761b478af4cf6d82afd87be5747e449 Jonas Dreßler <verdre@v0yd.nl>
+    Revert "clutter/stage: Wait longer with destroying the implicit grab entries"
+36654719ff6155511f9660cc1e45501d75dc09c4 Jonas Dreßler <verdre@v0yd.nl>
+    add more crossing tests for event delivery
+cab00e514191a75ae9ae1f7e96ff391f784ddf4d Jonas Dreßler <verdre@v0yd.nl>
+    tmp: make things public to JS again
+0ecf789398cbdd3e1225b2067d150640e20ef096 Jonas Dreßler <verdre@v0yd.nl>
+    FIXME: clutter/gesture: Small docs improvement
+6b314a81869cd2ba10904d1511be04e0cbcca668 Jonas Dreßler <verdre@v0yd.nl>
+    clutter/pan-gesture: Add pickup_on_press API
+fa9c684166f7838aa635155e6d5af7748fa8f03b Jonas Dreßler <verdre@v0yd.nl>
+    clutter/pan-gesture: Add APIs for getting absolute velocity and deltas
+aeaf36093915f3815c781f23588f65d2d4f561aa Jonas Dreßler <verdre@v0yd.nl>
+    clutter/stage: Cancel implicit grab if the whole grab tree goes unmapped
+f5d571aaf454012c6ca2490445b9adee999e7eec Jonas Dreßler <verdre@v0yd.nl>
+    clutter/input-only-action: Propagate all events
+420371e2b2db3a9b4238eab0fc4247b8fca348d3 Jonas Dreßler <verdre@v0yd.nl>
+    clutter/stage: Make sure sequence events never get stopped by actions
+3eceb1079ce4c0775337ae07f1478b59fcbe53f1 Jonas Dreßler <verdre@v0yd.nl>
+    clutter/gesture: Introduce inhibition of gestures
+946fd1adc12de1f64d647f8e372bbfd0f304911e Jonas Dreßler <verdre@v0yd.nl>
+    clutter/gesture: Allow re-negotiating relationships between gestures
+0f0a7ec53cc31c5510b692bfc352f4712a04df07 Jonas Dreßler <verdre@v0yd.nl>
+    clutter/pan-gesture: Re-negotiate gesture relationships on added points
+896d4a014eb47076706ffc8ccbfa0635f9cc0119 Jonas Dreßler <verdre@v0yd.nl>
+    tests/clutter/conform: Add tests for more complex gesture relationships
+af30fabceb7b812b33f7d79ddb1e8be4abf921fb Jonas Dreßler <verdre@v0yd.nl>
+    tests/clutter/conform: Test the new relationships_changed() api
+11c8bc9f0337952152ecd6a24bf0b1521d53fce2 Jonas Dreßler <verdre@v0yd.nl>
+    clutter/gesture: Allow fine-grained control over independent gestures
+35615ca574b171ee8178fb141aa4225c977982cc Jonas Dreßler <verdre@v0yd.nl>
+    tests/gesture-relationship: Add test for recognizing independently
+60a44f2a5b526b4bdbd61f72cb12115cf8e67c26 Jonas Dreßler <verdre@v0yd.nl>
+    window-drag: Allow shake-unmaximizing single-dimension maximized windows
+b5d0e835f44b50fd998e3f0855a212d080176995 Jonas Dreßler <verdre@v0yd.nl>
+    atomic state changes
+28bb6f1a5367b1c7714850815c91b8b9603bf50c Jonas Dreßler <verdre@v0yd.nl>
+    place: Auto-maximize windows larger than workarea in proper dimensions
+e9f7350315da70e99a02fda2bbff60fa4f69981a Jonas Dreßler <verdre@v0yd.nl>
+    stuff
+ce3eda82f1d36ced75a1875503a84df0ab923512 Jonas Dreßler <verdre@v0yd.nl>
+    window: Go through proper channels when maximizing windows early
+fa9fd8c3799ebe91057d17526846eb195acd8566 Jonas Dreßler <verdre@v0yd.nl>
+    clutter/gesture: Add manual inhibition and inhibit until recognize API
+def8c17cb55ade028455428e2c0222aa6795f2fc Jonas Dreßler <verdre@v0yd.nl>
+    window: Make maximize-after-placement x11 session specific
+2ca9c81b2dbf47d934cd3cd626d4c819478c7129 Jonas Dreßler <verdre@v0yd.nl>
+    a few changes to gestures again
+283256abe421c8a2b0fa1d9aa1c34e9128b06c05 Jonas Dreßler <verdre@v0yd.nl>
+    place: Pass new size to placement algorithms
+1ae15f1e9ca3ddd1f170387f9351e6786915b481 Jonas Dreßler <verdre@v0yd.nl>
+    more gesture state
+ea105d3513214ef5e18b257761429745be4fe007 Jonas Dreßler <verdre@v0yd.nl>
+    window: Allow placing new windows later
+fcfe12ac086e269593cb0205fe0b39986c048748 Jonas Dreßler <verdre@v0yd.nl>
+    am ges
+12a9f3384f4a1d78398af7e737729e8ee07bedca Jonas Dreßler <verdre@v0yd.nl>
+    window: Try to place windows when unmaximizing
+57fb40be8969052cccc1562d5404e3b1599b1b28 Jonas Dreßler <verdre@v0yd.nl>
+    gestures: Global recursion tracking for debugging
+34170c109a9e9d8b8a967312acf986b93006cdbb Jonas Dreßler <verdre@v0yd.nl>
+    window: Make up size when unmaximizing without saved sizes
+d6ee5458dff73d72df68016824409e7d44e8f004 Jonas Dreßler <verdre@v0yd.nl>
+    gestures: Log better on recursive state changes
+80e6eb345de4de67f7b9c11753f9ced4f7090327 Jonas Dreßler <verdre@v0yd.nl>
+    window: Move auto-maximizing too large windows out of placement code
+51c7e18b5c46e0cf3da7913483340ed288f1127a Jonas Dreßler <verdre@v0yd.nl>
+    gesture: Add a comment about a tricky case
+b1dccbffc12e9a43b5f05f05ccb27bf2bbfba365 Jonas Dreßler <verdre@v0yd.nl>
+    stage: Don't skip touch events
+49f81f925abacfd77d65a5e85686d10897244fcf Jonas Dreßler <verdre@v0yd.nl>
+    orientation-manager: Use g_autoptr for GError and GVariant
+2181875bc42aaf7202461fc971be092456dea525 Jonas Dreßler <verdre@v0yd.nl>
+    orientation-manager: Refactor orientation changed idle a bit
+a211c5797d06188693fd6d3127687d16f26d9f23 Jonas Dreßler <verdre@v0yd.nl>
+    orientation-manager: Make claiming and releasing sensor more generic
+464ef836ef1bc8ea1a9b9760f8d355b8214a2ec4 Jonas Dreßler <verdre@v0yd.nl>
+    orientation-manager: Add API for inhibiting orientation change listening
+e44fe10da0f1932da16623ec3bd7cebce4cd2492 Jonas Dreßler <verdre@v0yd.nl>
+    orientation-manager: Simplify orientation states
+317846525b63530085dfdfa63bf88b9a6438fb57 Jonas Dreßler <verdre@v0yd.nl>
+    orientation-manager: Emit new signal ::sensor-active after claiming sensor
+2a02641d3e744a0a92774879d85e376ab27c8a5f Jonas Dreßler <verdre@v0yd.nl>
+    orientation-manager: Set orientation to UNDEFINED when sensor disappears
+72d3aa44cefb4cdfab590d9728b1dc3c42ad7496 Jonas Dreßler <verdre@v0yd.nl>
+    window: Add a few more debug messages for placement
+184576dafd971870f13a69dfb2bbe0d6c797500f Jonas Dreßler <verdre@v0yd.nl>
+    orientation-manager: Get accelerometer property manually after claiming
+d54fc746d8050fc2413c180a9ab9338120424bc6 Jonas Dreßler <verdre@v0yd.nl>
+    window: Add a toggle to disable grabbing windows
+82234f905017c29025197ffbb4980d88d7afcb26 Jonas Dreßler <verdre@v0yd.nl>
+    tests/sensors-proxy-mock: Properly keep track of claiming clients
+99da47eb86a49de6dc72dac80a24231afb9714eb Jonas Dreßler <verdre@v0yd.nl>
+    window-x11: ignore maximize/unmaximize sttate changes from xserver
+b69cf427176e7b2dfc407670981ced3c7b9eab26 Jonas Dreßler <verdre@v0yd.nl>
+    tests/monitor-unit: Don't wait for reset after removing sensor proxy mock
+6643f03d4fe656594d1f8eb19575c8407ca78534 Jonas Dreßler <verdre@v0yd.nl>
+    window: Add transient-for-changed signal
+57a28af0c31ec29b0a69f140c470749affca036c Jonas Dreßler <verdre@v0yd.nl>
+    tests/sensors-proxy-mock: Don't wait for dbus client after creating the mock
+055187f6a441c6769a462f6dbbc60e64b1e414ab Jonas Dreßler <verdre@v0yd.nl>
+    window: Track horizontal and vertical can-maximize separately
+15e7ac348750b241d6d4953292d13578f3d38dad Jonas Dreßler <verdre@v0yd.nl>
+    tests/sensors-proxy-mock: Add function to check if accelerometer is claimed
+d546f590b04c6ccff18209b07be817801892c72c Jonas Dreßler <verdre@v0yd.nl>
+    window: Emit a signal when the state of can-maximize changes
+cddc0e6afcba6d082d3c128bf91ad5d45422e9f8 Jonas Dreßler <verdre@v0yd.nl>
+    backend: Inhibit orientation sensor when panel orientation is not managed
+1cfba7bac00285686a4423b34afa6c8319c6503e Jonas Dreßler <verdre@v0yd.nl>
+    window: Auto-unmaximize on size hints change and maximization is impossible
+b07ba14cfaf115936a104ea981a77ee3233f5fb2 Jonas Dreßler <verdre@v0yd.nl>
+    backend: Release accelerometer sensor when panel is powered off via DPMS
+158823eb25c9afb1cf4fee3815eb981faa7e4a73 Jonas Dreßler <verdre@v0yd.nl>
+    wayland/xdg-shell: Queue a move-resize op when size hints caused maximize
+ab42f12c9c903ac9096f077a3934606098ce45b3 Jonas Dreßler <verdre@v0yd.nl>
+    backend: Reset panel rotation when orientation is no longer managed
+43d093068a944e1eaa95421c33ec68f0b7d72055 Jonas Dreßler <verdre@v0yd.nl>
+    compositor: Leave dealing with effects to plugin during workspace change
+ae9054b94dea6f06d8d62a4496dac30f872fb0a5 Jonas Dreßler <verdre@v0yd.nl>
+    workspace: Introduce get_windows() api
+ae4645222a62a1b6157ba31d27e4c857dede862e Jonas Dreßler <verdre@v0yd.nl>
+    Revert "clutter: Do not toggle the OSK panel off after focus out"
+32d45ca1a35d2a7ddc4b32042153d3eda186e0d4 Jonas Dreßler <verdre@v0yd.nl>
+    tests/monitor-unit: Make signal emission tracking function generic
+265d6b8ed3f508ddbc21d0b3fef18a596a001886 Jonas Dreßler <verdre@v0yd.nl>
+    window: Allow maximizing modal dialogs
+78ce1c0b4b047bda2aeac973587f2f83efb48da1 Jonas Dreßler <verdre@v0yd.nl>
+    workspace-manager: Unify functions for removing/adding workspaces
+ae002d6264bbaea91991eac88bc476ec88e043b1 Dor Askayo <>
+    wayland/text-input: Open the OSK after setting input focus
+8e7bb8ef0383e6ba0d34dc4dbf597bef3d34d988 Jonas Dreßler <verdre@v0yd.nl>
+    monitor: Lower minimum logical monitor size
+1d7234c9dfa23cc7829a84959bd0f63d618c7130 Jonas Dreßler <verdre@v0yd.nl>
+    tests: Wait differently for orientation changes
+4c67aae1dc135b58d69cdde312407849ebd7efa9 Jonas Dreßler <verdre@v0yd.nl>
+    wayland-popup: Don't grab input from compositor for wayland popups
+057e4fdcfb4b4bfa076f570e7ad6190a5ae0cfc7 Jonas Dreßler <verdre@v0yd.nl>
+    Merge branch 'no-wayland-popup-grabs-48' into merge-important-stuff-48
+e6785ee541e4cc4e054775ae848ef01c7c7a4924 Jonas Dreßler <verdre@v0yd.nl>
+    Merge branch 'touch-disable-event-throttling-48' into merge-important-stuff-48
+43f12887681c81c731e150066191fc1a091d243c Jonas Dreßler <verdre@v0yd.nl>
+    Merge branch 'new-window-api-48' into merge-important-stuff-48
+412364f449a8e48099186a2d13e3ff30e3609742 Jonas Dreßler <verdre@v0yd.nl>
+    Merge branch 'workspace-manager-changes-48' into merge-important-stuff-48
+34cf8dbdde55872572242a087b67ae6ef4453e08 Jonas Dreßler <verdre@v0yd.nl>
+    Merge branch 'osk-fixes-48' into merge-important-stuff-48
+0c84dff85db80b7f98f4642bac32ece244738b1e Jonas Dreßler <verdre@v0yd.nl>
+    Merge branch 'lower-minimum-monitor-size-48' into merge-important-stuff-48
+b959e9a0e0cb4f51046014ce5ee384bc7b65f3d1 Jonas Dreßler <verdre@v0yd.nl>
+    Merge branch 'orientation-manager-main-48' into merge-important-stuff-48
+a8631ae25a880ad9323e5a78ac4883b7b42a56a9 Jonas Dreßler <verdre@v0yd.nl>
+    wayland/text-input: Reuse common function instead of duplicated logic
+369c287b38db867a3d49043aa6d0f2d53c269037 Jonas Dreßler <verdre@v0yd.nl>
+    window: Add API to query whether a window is an aliendalvik window
+e3e3c021cf6df46fa6badc7200504aac9d0cc668 Jonas Dreßler <verdre@v0yd.nl>
+    wayland/xdg-shell: Disable sending xdg_shell pings to Aliendalvik windows
+68c371639a415f586f42754ecbf212648d5a8eb5 Jonas Dreßler <verdre@v0yd.nl>
+    wayland/xdg-shell: Ignore xdg_toplevel::minimize() requests from Aliendalvik
+b9714597266949f62c7bebf91c37ab6abe2d0c9f Jonas Dreßler <verdre@v0yd.nl>
+    window: Switch the logic of geometry scale around for aliendalvik
+2af013f8e7fe8deee72b751ef821f7421efd3a74 Jonas Dreßler <verdre@v0yd.nl>
+    wayland/text-input: Replace focus for Aliendalvik with a proxy client
+6bba89c231e65ea0c58de34e1ee69b7bcce98e03 Jonas Dreßler <verdre@v0yd.nl>
+    clutter/input-method: Add infrastructure for sending the OSK rect to clients
+447e4038b001b34be7ab3a1329c73991d9962c57 Jonas Dreßler <verdre@v0yd.nl>
+    wayland/dma-buf: Use a guessed dmabuf stride for Aliendalvik
+2fac9a2cec5560795eaf84830eb57c4c07c2254c Jonas Dreßler <verdre@v0yd.nl>
+    wayland: Spam keyboard enter events when Aliendalvik tries to minimize
+010299c693e7ae05078ba403e385690dfc2c4963 Jonas Dreßler <verdre@v0yd.nl>
+    meta-wayland-surface: random crash fix
+e7efe0dc69e415525f14e3ecd0061431d475516a Jonas Dreßler <verdre@v0yd.nl>
+    window-wayland: Deal with another mystery crash
+6d036d0840bdab3eb9e69e236129ae62bd0f9c23 Jonas Dreßler <verdre@v0yd.nl>
+    avoid another mystery crash
+9ac7c348f3c27315c679f4c3ceefb5148c4b020a Jonas Dreßler <verdre@v0yd.nl>
+    compositor: Handle NULL window_actor case on size changes
+67341d2b8b70e7803fffbc198d6941cdf0b31170 Jonas Dreßler <verdre@v0yd.nl>
+    window-wayland: Handle case where parent of container is not a window actor
+10bf51458dd00fb45278d0461d369bf4c1de4c2f Jonas Dreßler <verdre@v0yd.nl>
+    settings: Always enable scale-monitor-framebuffer and xwayland-native-scaling
+000201a465404a6ce0c3036c59eb398060fc6235 Jonas Dreßler <verdre@v0yd.nl>
+    window-drag: Remove a check
+8c4268d2d0aa0aa41b7f146ccfbdf03ed5e0270c Jonas Dreßler <verdre@v0yd.nl>
+    prefs: Never attach modal dialogs
+f6facfe1142720098b03491a37a596cedcbf8d09 Jonas Dreßler <verdre@v0yd.nl>
+    display: Add a somewhat hacky way to forward events to calls on lockscreen
+0779583a723ab3c81929f9a2b2d4cdde5fbbec6c Jonas Dreßler <verdre@v0yd.nl>
+    Send events to the OSK during wayland popups
+790a6e287ba0fdedeec69cfd65f5c221f459dde8 Jonas Dreßler <verdre@v0yd.nl>
+    add a few assertions to catch a weird gesture crash
+8738515ecac9cfff961994b3f0549a43ece82c26 Jonas Dreßler <verdre@v0yd.nl>
+    clutter/grid-layout: Don't try aligning everything to pixels
+a2d3879e8ad85deadc6427d457fe769cb28a7abd Jonas Dreßler <verdre@v0yd.nl>
+    clutter/box-layout: Update actor request-mode when changing orientation
+9e809a18c793a7c84c4d1117005ee428ca3652a5 Jonas Dreßler <verdre@v0yd.nl>
+    constraints: Flip Wayland popups even if they won't full fit afterwards
+c0a67e885bc74ee2d5d1e5d5eae1f3162d74c4f4 Jonas Dreßler <verdre@v0yd.nl>
+    Revert "wayland/dma-buf: Use a guessed dmabuf stride for Aliendalvik"
+ca6926bcacbf595e1bfd5c832fc984cea6962835 Robert Mader <robert.mader@collabora.com>
+    window: Add mapped state
+f868bf6c951852b0b11340866daf4883f55a7514 Robert Mader <robert.mader@collabora.com>
+    wayland/xdg-shell: Sync MetaWindow and toplevel surface mapped state
+d3d43390cfdd3827662c5af69476b5741858989d Jonas Dreßler <verdre@v0yd.nl>
+    clutter/actor: Return empty box in get_transformed_extents() rather than NaN
+4bc7d2bb31ddbcabe6dcaebd8a3080ed65bee8ea Jonas Dreßler <verdre@v0yd.nl>
+    clutter: track implicit grab actors differently
+c3e9aaea1f68e36433321dfccd3933c326625654 Jonas Dreßler <verdre@v0yd.nl>
+    window: Avoid a division by 0 when new window has empty rect
+a8827793302a5d97f09ce7cab85e8a90555d1944 Michel Dänzer <mdaenzer@redhat.com>
+    wayland/xdg-shell: Check popup resource for parent unmapped signal
+8e37994672d1b559bec6d831b2d9c83143753779 Michel Dänzer <mdaenzer@redhat.com>
+    wayland/xdg-shell: Move grab error handling out of finish_popup_setup
+b50ad9ba64af0478ba2a42609b54d55f07c5aa63 Michel Dänzer <mdaenzer@redhat.com>
+    wayland/xdg-shell: Check for NULL xdg_popup->resource
+fe5777ca036d4542242c2980a5b6228dadba4768 Carlos Garnacho <carlosg@gnome.org>
+    wayland: Preserve key serials when switching focus in same client
+e4117cd9b1dcaa33aff9b72f36384e034e3d8b37 José Expósito <jexposit@redhat.com>
+    native/drm-lease: Check that monitor is not NULL
+53180304681221b0df0fac3f12d052ba068ec2f8 Jonas Dreßler <verdre@v0yd.nl>
+    Adapt README for mobile mutter
+8048571481951e3f58e7e73ca4f0a90dda227b16 Christian Glombek <lorbus@fedoraproject.org>
+    Add Packit config
+7cb1e9bc53bd98532bd9a9d00ddcb613cd3774af Jonas Dreßler <verdre@v0yd.nl>
+    Bump version to 48.mobile.0

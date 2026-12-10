@@ -1,0 +1,50 @@
+Debian 13 amd64 UEFI test builder. First compilation attempt.
+Preparing mutter 48.7-0+deb13u1+surface1
+mutter_48.7-0+deb13u1.dsc.incoming: OK
+mutter_48.7-0+deb13u1.dsc: OK
+mutter_48.7.orig.tar.xz.incoming: OK
+mutter_48.7.orig.tar.xz: OK
+mutter_48.7-0+deb13u1.debian.tar.xz.incoming: OK
+mutter_48.7-0+deb13u1.debian.tar.xz: OK
+dpkg-source: info: building mutter using existing ./mutter_48.7.orig.tar.xz
+dpkg-source: info: building mutter in mutter_48.7-0+deb13u1+surface1.debian.tar.xz
+dpkg-source: info: building mutter in mutter_48.7-0+deb13u1+surface1.dsc
+FAILED: clutter/clutter/libmutter-clutter-16.so.0.0.0.p/clutter-click-action.c.o 
+../clutter/clutter/clutter-click-action.h:66:28: error: unknown type name ‘ClutterLongPressState’; did you mean ‘ClutterColorState’?
+../clutter/clutter/clutter-click-action.c:193:18: error: ‘CLUTTER_LONG_PRESS_ACTIVATE’ undeclared (first use in this function)
+../clutter/clutter/clutter-click-action.c:227:18: error: ‘CLUTTER_LONG_PRESS_QUERY’ undeclared (first use in this function)
+../clutter/clutter/clutter-click-action.c:256:22: error: ‘CLUTTER_LONG_PRESS_CANCEL’ undeclared (first use in this function); did you mean ‘CLUTTER_TOUCH_CANCEL’?
+/usr/include/glib-2.0/glib/gmacros.h:970:16: error: ‘ClutterClickActionClass’ {aka ‘struct _ClutterClickActionClass’} has no member named ‘long_press’
+../clutter/clutter/clutter-click-action.c:666:19: error: ‘CLUTTER_TYPE_LONG_PRESS_STATE’ undeclared (first use in this function); did you mean ‘CLUTTER_TYPE_GRAB_STATE’?
+FAILED: clutter/clutter/libmutter-clutter-16.so.0.0.0.p/clutter-gesture-action.c.o 
+../clutter/clutter/clutter-gesture-action.h:128:90: error: unknown type name ‘ClutterGestureTriggerEdge’
+../clutter/clutter/clutter-gesture-action.h:131:1: error: unknown type name ‘ClutterGestureTriggerEdge’
+../clutter/clutter/clutter-gesture-action.c:119:3: error: unknown type name ‘ClutterGestureTriggerEdge’
+../clutter/clutter/clutter-gesture-action.c:396:26: error: ‘CLUTTER_GESTURE_TRIGGER_EDGE_AFTER’ undeclared (first use in this function)
+../clutter/clutter/clutter-gesture-action.c:458:25: error: ‘CLUTTER_GESTURE_TRIGGER_EDGE_BEFORE’ undeclared (first use in this function)
+../clutter/clutter/clutter-gesture-action.c:583:7: error: implicit declaration of function ‘clutter_gesture_action_set_threshold_trigger_edge’; did you mean ‘clutter_gesture_action_get_threshold_trigger_edge’? [-Wimplicit-function-declaration]
+../clutter/clutter/clutter-gesture-action.c:694:24: error: ‘CLUTTER_TYPE_GESTURE_TRIGGER_EDGE’ undeclared (first use in this function); did you mean ‘CLUTTER_TYPE_GESTURE_STATE’?
+../clutter/clutter/clutter-gesture-action.c:695:24: error: ‘CLUTTER_GESTURE_TRIGGER_EDGE_NONE’ undeclared (first use in this function)
+../clutter/clutter/clutter-gesture-action.c:829:16: error: ‘CLUTTER_GESTURE_TRIGGER_EDGE_NONE’ undeclared (first use in this function)
+../clutter/clutter/clutter-gesture-action.c:1099:26: error: ‘CLUTTER_GESTURE_TRIGGER_EDGE_AFTER’ undeclared (first use in this function)
+../clutter/clutter/clutter-gesture-action.c:1251:52: error: unknown type name ‘ClutterGestureTriggerEdge’
+../clutter/clutter/clutter-gesture-action.c:1276:1: error: unknown type name ‘ClutterGestureTriggerEdge’
+../clutter/clutter/clutter-gesture-action.c:1282:25: error: ‘CLUTTER_GESTURE_TRIGGER_EDGE_NONE’ undeclared (first use in this function)
+FAILED: clutter/clutter/libmutter-clutter-16.so.0.0.0.p/clutter-pan-action.c.o 
+../clutter/clutter/clutter-gesture-action.h:128:90: error: unknown type name ‘ClutterGestureTriggerEdge’
+../clutter/clutter/clutter-gesture-action.h:131:1: error: unknown type name ‘ClutterGestureTriggerEdge’
+../clutter/clutter/clutter-pan-action.c:152:29: error: ‘CLUTTER_PAN_AXIS_AUTO’ undeclared (first use in this function); did you mean ‘CLUTTER_PAN_AXIS_BOTH’?
+../clutter/clutter/clutter-pan-action.c:425:3: error: unknown type name ‘ClutterGestureTriggerEdge’
+../clutter/clutter/clutter-pan-action.c:428:10: error: ‘CLUTTER_GESTURE_TRIGGER_EDGE_AFTER’ undeclared (first use in this function)
+../clutter/clutter/clutter-pan-action.c:429:3: error: implicit declaration of function ‘clutter_gesture_action_set_threshold_trigger_edge’; did you mean ‘clutter_gesture_action_get_threshold_trigger_edge’? [-Wimplicit-function-declaration]
+../clutter/clutter/clutter-pan-action.c:491:24: error: ‘CLUTTER_PAN_AXIS_NONE’ undeclared (first use in this function); did you mean ‘CLUTTER_PAN_AXIS_BOTH’?
+../clutter/clutter/clutter-pan-action.c:624:29: error: ‘CLUTTER_PAN_AXIS_NONE’ undeclared (first use in this function); did you mean ‘CLUTTER_PAN_AXIS_BOTH’?
+../clutter/clutter/clutter-pan-action.c:625:29: error: ‘CLUTTER_PAN_AXIS_AUTO’ undeclared (first use in this function); did you mean ‘CLUTTER_PAN_AXIS_BOTH’?
+../clutter/clutter/clutter-pan-action.c:651:25: error: ‘CLUTTER_PAN_AXIS_NONE’ undeclared (first use in this function); did you mean ‘CLUTTER_PAN_AXIS_BOTH’?
+../clutter/clutter/clutter-pan-action.c:886:10: error: ‘CLUTTER_PAN_AXIS_NONE’ undeclared (first use in this function); did you mean ‘CLUTTER_PAN_AXIS_BOTH’?
+../clutter/clutter/clutter-pan-action.c:889:10: error: ‘CLUTTER_PAN_AXIS_AUTO’ undeclared (first use in this function); did you mean ‘CLUTTER_PAN_AXIS_BOTH’?
+../clutter/clutter/clutter-pan-action.c:896:10: error: ‘CLUTTER_PAN_X_AXIS’ undeclared (first use in this function); did you mean ‘CLUTTER_REPEAT_X_AXIS’?
+../clutter/clutter/clutter-pan-action.c:900:10: error: ‘CLUTTER_PAN_Y_AXIS’ undeclared (first use in this function); did you mean ‘CLUTTER_REPEAT_Y_AXIS’?
+ninja: build stopped: subcommand failed.
+dh_auto_build: error: cd obj-x86_64-linux-gnu && LC_ALL=C.UTF-8 ninja -j6 -v returned exit code 1
+dpkg-buildpackage: error: debian/rules binary subprocess returned exit status 2

@@ -1,0 +1,83 @@
+#!/usr/bin/env bash
+# SPDX-License-Identifier: GPL-2.0-or-later
+set -euo pipefail
+export LC_ALL=C TZ=UTC
+root=$(cd -- "$(dirname -- "$0")/.." && pwd)
+: "${BUILD_DIR:=$root/build}"
+: "${PORT_REVISION:=1}"
+: "${PORT_DATE:=2026-12-10T00:00:00Z}"
+: "${DEBIAN_MIRROR:=https://deb.debian.org/debian}"
+: "${SECURITY_MIRROR:=https://deb.debian.org/debian-security}"
+export SOURCE_DATE_EPOCH
+SOURCE_DATE_EPOCH=$(date -d "$PORT_DATE" +%s)
+if [[ $(dpkg --print-architecture) != amd64 || $(. /etc/os-release; echo "$VERSION_CODENAME") != trixie || $EUID == 0 ]]; then
+    echo 'Run as an ordinary user with sudo in a disposable Debian 13 amd64 builder.' >&2
+    exit 2
+fi
+mkdir -p "$BUILD_DIR"
+BUILD_DIR=$(cd -- "$BUILD_DIR" && pwd)
+stage=$(mktemp -d "$BUILD_DIR/iso.XXXXXXXX")
+printf 'Live-build work directory: %s\n' "$stage"
+
+name=debian-13-gnome-mobile-surface-pro1
+source_version() {
+    awk -v name="$1" '$1 == name { print $2 }' "$root/sources.lock"
+}
+mutter="$(source_version mutter)+surface$PORT_REVISION"
+shell="$(source_version gnome-shell)+surface$PORT_REVISION"
+
+cd -- "$stage"
+mkdir -p config
+cp -a "$root/live/config/." config/
+mkdir -p config/packages.chroot config/includes.chroot/usr/share/doc/surface-gnome-mobile
+manifest=config/includes.chroot/usr/share/doc/surface-gnome-mobile/versions
+while read -r package; do
+    case $package in
+        gnome-shell|gnome-shell-common) version=$shell ;;
+        *) version=$mutter ;;
+    esac
+    found=0
+    for arch in amd64 all; do
+        deb="$BUILD_DIR/packages/${package}_${version}_${arch}.deb"
+        if [[ -f $deb ]]; then
+            install -m 0644 "$deb" config/packages.chroot/
+            found=$((found + 1))
+        fi
+    done
+    if [[ $found != 1 ]]; then
+        echo "Expected one .deb for $package=$version; found $found." >&2
+        exit 1
+    fi
+    printf '%s %s\n' "$package" "$version" >> "$manifest"
+done < "$root/live/runtime-patched.list"
+
+lb config --ignore-system-defaults --mode debian \
+    --architecture amd64 --distribution trixie --archive-areas 'main non-free-firmware' \
+    --binary-image iso-hybrid --bootloaders 'syslinux grub-efi' --uefi-secure-boot auto \
+    --debian-installer live --debian-installer-distribution trixie --debian-installer-gui true \
+    --linux-flavours amd64 --apt-recommends false --apt-secure true --security true --updates true \
+    --firmware-chroot false --firmware-binary false --memtest none \
+    --mirror-bootstrap "$DEBIAN_MIRROR" --mirror-chroot "$DEBIAN_MIRROR" \
+    --mirror-chroot-security "$SECURITY_MIRROR" --mirror-debian-installer "$DEBIAN_MIRROR" \
+    --mirror-binary https://deb.debian.org/debian \
+    --mirror-binary-security https://deb.debian.org/debian-security \
+    --chroot-squashfs-compression-type zstd --checksums sha256 \
+    --bootappend-live 'boot=live components username=surface locales=en_US.UTF-8 keyboard-layouts=us' \
+    --iso-volume 'Debian 13 Surface GNOME Mobile' --image-name "$name"
+
+sudo --preserve-env=SOURCE_DATE_EPOCH,LC_ALL,TZ lb build 2>&1 | tee build.log
+image="${name}-amd64.hybrid.iso"
+if [[ ! -s $image ]]; then
+    echo "Could not locate expected live-build ISO $stage/$image" >&2
+    exit 1
+fi
+mkdir -p "$BUILD_DIR/iso"
+install -m 0644 "$image" "$BUILD_DIR/iso/$name-amd64.iso"
+if [[ -s $stage/$name-amd64.packages ]]; then
+    install -m 0644 "$stage/$name-amd64.packages" "$BUILD_DIR/iso/$name-amd64.packages"
+fi
+cd -- "$BUILD_DIR/iso"
+sha256sum "$name-amd64.iso" > "$name-amd64.iso.sha256"
+xorriso -indev "$name-amd64.iso" -report_el_torito plain -report_system_area plain > "$name-amd64.eltorito.txt" 2>&1
+grep -Eq 'El Torito boot img.*UEFI' "$name-amd64.eltorito.txt"
+printf 'Image: %s/%s-amd64.iso\n' "$PWD" "$name"

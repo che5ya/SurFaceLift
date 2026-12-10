@@ -1,0 +1,10 @@
+BdsDxe: loading Boot0001 "UEFI QEMU DVD-ROM QM00001 " from PciRoot(0x0)/Pci(0x1F,0x2)/Sata(0x0,0xFFFF,0x0)
+BdsDxe: starting Boot0001 "UEFI QEMU DVD-ROM QM00001 " from PciRoot(0x0)/Pci(0x1F,0x2)/Sata(0x0,0xFFFF,0x0)
+BdsDxe: loading Boot0008 "debian" from HD(1,GPT,5EB96D1D-70B5-41CC-9459-1D64C00CE07C,0x800,0x1E8000)/\EFI\debian\grubx64.efi
+BdsDxe: starting Boot0008 "debian" from HD(1,GPT,5EB96D1D-70B5-41CC-9459-1D64C00CE07C,0x800,0x1E8000)/\EFI\debian\grubx64.efi
+QEMU block devices after eject:
+pflash0: media present
+pflash1: media present
+virtio0: media present
+ide0-cd0: media empty
+ide2-cd0: media empty

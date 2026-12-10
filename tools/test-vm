@@ -1,0 +1,29 @@
+#!/usr/bin/env bash
+# SPDX-License-Identifier: GPL-2.0-or-later
+set -euo pipefail
+if [[ $# != 1 || ! -f $1 ]]; then
+    echo "Usage: $0 path/to/image.iso" >&2
+    exit 2
+fi
+iso=$(realpath -- "$1")
+: "${OVMF_DIR:=/usr/share/OVMF}"
+: "${VM_DIR:=$PWD/surface-test-vm}"
+: "${QEMU_ACCEL:=tcg}"
+mkdir -p "$VM_DIR"
+cd -- "$VM_DIR"
+if [[ ! -e disk.qcow2 ]]; then
+    qemu-img create -f qcow2 disk.qcow2 32G
+fi
+if [[ ! -e vars.fd ]]; then
+    cp -- "$OVMF_DIR/OVMF_VARS_4M.fd" vars.fd
+fi
+args=()
+if [[ ${BOOT_INSTALLED:-0} == 0 ]]; then
+    args+=(-drive "file=$iso,format=raw,media=cdrom,readonly=on" -boot order=d)
+fi
+exec qemu-system-x86_64 -machine q35 -accel "$QEMU_ACCEL" -cpu IvyBridge,-tsc-deadline \
+    -m 4096 -smp 2 -device virtio-vga -device qemu-xhci -device usb-tablet \
+    -drive "if=pflash,format=raw,readonly=on,file=$OVMF_DIR/OVMF_CODE_4M.fd" \
+    -drive if=pflash,format=raw,file=vars.fd \
+    -drive if=virtio,format=qcow2,file=disk.qcow2 \
+    -nic user,model=virtio-net-pci -serial file:serial.log "${args[@]}"

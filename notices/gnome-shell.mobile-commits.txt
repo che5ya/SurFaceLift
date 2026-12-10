@@ -1,0 +1,766 @@
+309964569658d8127ea8b3619325a62de217af0b Vasil Pupkin <3abac@3a.by>
+    Add Belarusian (Latin) translation
+35beb976b71304c86b1a7e1c75ed5b0912908350 Daniel Mustieles <daniel.mustieles@gmail.com>
+    Updated Spanish translation
+6f262defa917b8ba9b75157b1f54c365d5e06568 Florian Müllner <fmuellner@gnome.org>
+    Revert "ci: Disable sysext temporarily"
+07ce2f1170c3b3037941a0b4221255675cc6a3a2 Florian Müllner <fmuellner@gnome.org>
+    Revert "ci: Disable container building temporarily"
+8447292e7e186f79b8eb8627072d18b8eb459588 Sebastian Keller <skeller@gnome.org>
+    slider: Use correct handle size when calculating rightmost position
+8191d1d5798d3eca447a23549762659618075d93 Sebastian Keller <skeller@gnome.org>
+    slider: Align handle size with with pixel grid
+8032eeacbb89d9d953d2fae73e80ed089642b5ab Florian Müllner <fmuellner@gnome.org>
+    subprojects/shew: Ignore GdkX11 deprecations
+6f48cd96248f155d321110b7f80bcf7942f43024 Antonio Marin <gnmer.6qxyg@slmail.me>
+    Update Romanian translation
+3c1f6113fafda391e360114987298a14c6d72f66 Danial Behzadi <dani.behzi@ubuntu.com>
+    Update Persian translation
+83ee2cbd3f9b53a66af2e5708008d487ed74b056 Jose Riha <jose1711@gmail.com>
+    Update Slovak translation
+226e2763834bdff950da18914a27830e168e7c06 Jose Riha <jose1711@gmail.com>
+    Update Slovak translation
+0ba0a21bc9fd48f66aeeeaf4ff87ca7ad237b022 Cheng-Chia Tseng <pswo10680@gmail.com>
+    Update Chinese (Taiwan) translation
+2266a4539c65310f46c3f40f3a72f38becb19b93 Cheng-Chia Tseng <pswo10680@gmail.com>
+    Update Chinese (Taiwan) translation
+c8fa914bdf2d139584a079d8d9df25d5da002812 Jonas Dreßler <verdre@v0yd.nl>
+    unlockDialog: Move from TapAction to ClickGesture
+7b082297d157754aaa464e89e4fd2031075cccbe Jonas Dreßler <verdre@v0yd.nl>
+    Replace "long-press" of click action with ClutterLongPressGesture
+4b51da0beaa0e5b6978d393cc1ede7a2121dc577 Jonas Dreßler <verdre@v0yd.nl>
+    Replace ClutterClickAction with new ClutterClickGesture
+30d5f5d056a8d13a17a3b90b182e5f174ade55ad Jonas Dreßler <verdre@v0yd.nl>
+    appDisplay: Use LongPress and Click gestures for opening popup menu
+86238abfebc256e1c6d6a82137fa914186d7d3b4 Jonas Dreßler <verdre@v0yd.nl>
+    popupMenu: Allow opening without a grab
+26e8a3cd8a13d368b75f7b029368bbe32cf2c075 Jonas Dreßler <verdre@v0yd.nl>
+    appDisplay: Set popup menu side via parameter to AppIcon class
+61c94e7c923a6c12af5ae148abb44371e6c68140 Jonas Dreßler <verdre@v0yd.nl>
+    appDisplay: Don't take grab for popup menu immediately
+8ed09e0900cd5d7615e1ca9074ab53f5b3fb997b Jonas Dreßler <verdre@v0yd.nl>
+    st/button: Use ClutterClickGesture instead of own button-press tracking
+0aebf9448b3f363dc6bdc81ee8a15e7cf260e872 Jonas Dreßler <verdre@v0yd.nl>
+    Switch to ClutterPanGesture for recognizing pan gestures
+a620e99b116e14b10e317c86b5624248a48d39b6 Jonas Dreßler <verdre@v0yd.nl>
+    swipeTracker: Port to use ClutterPanGesture
+79bad594925d9acf2b5655c0a13f7e7847fb8e03 Jonas Dreßler <verdre@v0yd.nl>
+    appDisplay: Remove action mode limitation for swipe tracker
+5043f378b3337fcc7fc7502f0f645877e481bcc3 Jonas Dreßler <verdre@v0yd.nl>
+    Port the EdgeDragAction to ClutterGesture
+8c3ad2ed8bc58a8e1d9ea275ae9ad34bcad43d7d Jonas Dreßler <verdre@v0yd.nl>
+    Add a ClutterGesture subclass for start DND operations
+3407cc3565ac6d55c7eae6f7fb09ed5c2847969a Jonas Dreßler <verdre@v0yd.nl>
+    dnd: Use ClutterGesture to start DnD interactions
+29afafba45d39605502be8967eea3ec8a8dd55e2 Jonas Dreßler <verdre@v0yd.nl>
+    windowPreview/appDisplay: Disconnect from dnd gesture on destroy
+ab3af881ac2a3ce6dff2ff6087d0623d42715b9d Jonas Dreßler <verdre@v0yd.nl>
+    Leave cancelling conflicting gestures to Clutters machinery
+0dddab5b00036212e71c176b547da6e2e3d85c73 Jonas Dreßler <verdre@v0yd.nl>
+    keyboard: Make emoji keyboard button always visible
+ed19c162bf36f5bd90b486e36770dc83fdafd29e Jonas Dreßler <verdre@v0yd.nl>
+    keyboard: Hide the osk when opening overview
+b7ab16e5df54fbeb5160bb1a0c05d5674e695639 Jonas Dreßler <verdre@v0yd.nl>
+    data: Introduce new smiley icon for emoji button on the OSK
+65ca43cbe604e826d6fb6d9fd0d0112f80988352 Jonas Dreßler <verdre@v0yd.nl>
+    keyboard: Always open OSK with default layer
+595ac5e9e1411e707faff8b5d95bf8f82fd9e606 Jonas Dreßler <verdre@v0yd.nl>
+    keyboard: Make emoji page switching animation interruptible
+1e8d6886ba095daa0d33e71ed2ec2d6f5bfcbb64 Jonas Dreßler <verdre@v0yd.nl>
+    keyboard: Use icons to label emoji pages instead of emojis
+76aa40a306f6bbf72133cac0c5388518a67bb788 Jonas Dreßler <verdre@v0yd.nl>
+    keyboard: Don't use StButton click gesture for emoji bottom row
+ad903a1ea950d7d35a424fa07a956af6940dae44 Jonas Dreßler <verdre@v0yd.nl>
+    keyboard: Add a bottom-row-key css class for the emoji bottom row
+a7c2d651e14b9c988baa86c6d168c6e0f8e880a7 Jonas Dreßler <verdre@v0yd.nl>
+    keyboard: Allow emitting keyvals from emoji keyboard
+ce5c6ba8f33d4b4c90212b4fefbca009eca41959 Jonas Dreßler <verdre@v0yd.nl>
+    keyboard: Add backspace key in emoji keyboard bottom row
+db76b6a33d7300490b4f2205de8da5e078ac0344 Jonas Dreßler <verdre@v0yd.nl>
+    FIXME: keyboard: Layout differently when on phone
+79c4d8f497a54ac61d458425e1ee6aab36c0cedd Jonas Dreßler <verdre@v0yd.nl>
+    keyboard: Use KEY_SIZE for grid layout of emoji keyboard too
+9db794a5f2b93449e77325b19f0860232b8f320d Jonas Dreßler <verdre@v0yd.nl>
+    style: Make emoji key backgrounds transparent
+2c6f45d93b7e37153e7e4e178f69f51fbdea55af Jonas Dreßler <verdre@v0yd.nl>
+    keyboard: Dynamically add CSS classes to all action OSK keys
+2590ed07016ee6a46365381641292db74fe776ee Jonas Dreßler <verdre@v0yd.nl>
+    style/keyboard: Overhaul key style a bit and include mobile style
+497f444cdaccd7733c02f0b2b58d0dd72041adb3 Jonas Dreßler <verdre@v0yd.nl>
+    osk-layouts: Show modifier keys in all layers of extended OSKs
+3bcbda619987488a33a5faa8b6e00e7d67cd6f3e Jonas Dreßler <verdre@v0yd.nl>
+    keyboard: Keep modifiers pressed during level switch
+062b6c56b3a354aee1cf65c5ebd170d49e748508 Jonas Dreßler <verdre@v0yd.nl>
+    FIXME: keyboard: Allow setting a right offset for keys in OSK layouts
+33f6e06f00f728c3b149758468e63fece950c479 Jonas Dreßler <verdre@v0yd.nl>
+    keyboard: Don't use special OSK for purpose EMAIL and URL on phones
+c7cdf2ebc4836405bd96ada1f656bcfdc1ec4727 Jonas Dreßler <verdre@v0yd.nl>
+    keyboard: Load mobile keyboards and extended mobile keyboards
+0b92df280fd55c7fe64414dbe72bb546c070422e Jonas Dreßler <verdre@v0yd.nl>
+    keyboard: Show language chooser popup on long press of emoji button
+5641186036414ee8061018c447f5de02197948df Jonas Dreßler <verdre@v0yd.nl>
+    keyboard: Add a pull down touch gesture to hide the OSK
+db8b949df8c696046a18f3049580326b35bfc325 Jonas Dreßler <verdre@v0yd.nl>
+    keyboard: Handle small screens in AspectContainer
+87ab68a8ce265f8c515f88a98ccbaf2593b616c0 Jonas Dreßler <verdre@v0yd.nl>
+    keyboard: Remove the OSK rest timeout
+6e3158864f43ce6b10355a12a22c4ed202850152 Jonas Dreßler <verdre@v0yd.nl>
+    FIXME: keyboard: Resize the window when OSK opens instead of moving
+6a21556676933697971bd4cffa15028c5762b0a4 Jonas Dreßler <verdre@v0yd.nl>
+    swipeTracker: Move distance from individual gestures to SwipeTracker
+637ad3a5c3d70d09b5bac606a790968e4c0de929 Jonas Dreßler <verdre@v0yd.nl>
+    style/keyboard: Change OSK background color to same color as bottom bar
+f0118213ad617ca06025dc7076a69a3d5e8491be Jonas Dreßler <verdre@v0yd.nl>
+    swipeTracker: Remove touchpad event handling code
+8775ede9e275b164fe11dcc80766a451b88b0402 Jonas Dreßler <verdre@v0yd.nl>
+    keyboard: Actually hide suggestions if they're unavailable
+da33f85166abd251118b7e62b1b6a77bdc19dcef Jonas Dreßler <verdre@v0yd.nl>
+    overview: Don't show coverPane during gesture
+3351809cd9c3d89c04d0fd1335aeb2c87fb47f8e Jonas Dreßler <verdre@v0yd.nl>
+    keyboard: Expose the typing booster suggestions as more mobile-friendly UI
+bf2ea25db91dcfe16327415cec35d3bb8a8c76c5 Jonas Dreßler <verdre@v0yd.nl>
+    overview: Make the three finger swipe gesture use the bubble phase
+4923d2767b3a3d720b16890eaa01727fd09b45ed Jonas Dreßler <verdre@v0yd.nl>
+    keyboard: Allow long-pressing keyvals in the emoji keyboard too
+518d221c55c38bf3b7cfb3f825fde28c7ce8df35 Jonas Dreßler <verdre@v0yd.nl>
+    swipeTracker: Use ClutterGesture state machine for own state tracking
+6659695a85701768f2d0d6af2572fa1bbcbf541f Jonas Dreßler <verdre@v0yd.nl>
+    keyboard: Allow using key-repeat for all keyval keys
+8c0570087077e73014e51077757ebb24540d6d26 Jonas Dreßler <verdre@v0yd.nl>
+    IN OTHER BRANCH swipeTracker: Add a small comment
+82147aab54b2ffa13e4e9af42721692b8af418ba Jonas Dreßler <verdre@v0yd.nl>
+    keyboard: Always use keyval instead of wl-text-input for the backspace key
+574f24ef6f7d55150abf84f5147f61a9e8236dae Jonas Dreßler <verdre@v0yd.nl>
+    IN OTHER BRANCH swipeTracker: Handle multi page swipes a bit better
+99a556f8555afa7d6168cd7e1c6f7a5e0b9ccd1e Jonas Dreßler <verdre@v0yd.nl>
+    keyboard: Add a double click gesture on the bottom bar to trigger the OSK
+5701d5072d58e1cd5d62872e4931f4fe08af9505 Jonas Dreßler <verdre@v0yd.nl>
+    IN OTHER BRANCH workspacesView: Use workspace size as distance passed to swipe tracker
+db524b6a47cdb4fb17cd745fa2b692430a0bcc1f Jonas Dreßler <verdre@v0yd.nl>
+    layout: tell display which actor is the keyboard box
+f1826deec15c2e5c86196593f2a0402de834a07e Jonas Dreßler <verdre@v0yd.nl>
+    IN OTHER BRANCH workspacesView: Remove _updateVisibility() function
+cdd4320d663c76e2cddd41cf9fc9d35d0539e7b3 Jonas Dreßler <verdre@v0yd.nl>
+    style/keyboard: Make style of the extended keys popup mobile friendly
+21e67ed507d8f2cf9fcb6029c9bf594f34a2315c Jonas Dreßler <verdre@v0yd.nl>
+    workspacesView: Drop support for swiping vertical workspaces
+c310081c9fb92d0946c9d77e73366e2c441b8a09 Jonas Dreßler <verdre@v0yd.nl>
+    style/keyboard: go back to old (smaller) icon size again
+a70dfb8bbc15a8205a5648059ec855987541cdcf Jonas Dreßler <verdre@v0yd.nl>
+    overview: Replace prepareToEnterOverview() with vfunc_show()
+832c512793789ccad4b3b0e7ec34e7dfbeed3f57 Jonas Dreßler <verdre@v0yd.nl>
+    keyboard: Add press-feedback and move keys up while pressed
+bacde163705ff3e5521fd01e6b8c546bfb6771ea Jonas Dreßler <verdre@v0yd.nl>
+    overview: Add another workspacesView gesture up to the overview
+5996c7c93ec68106f21c1bf9a987e1c2d14dad93 Jonas Dreßler <verdre@v0yd.nl>
+    keyboard: Make latching gesture a double click and change levels on press
+481b4769d22e850c5059cd50df5b45bb7b602c3e Jonas Dreßler <verdre@v0yd.nl>
+    IN OTHER BRANCH workspacesView: Remove scrollToActive() when touch gesture ended
+86b39c2fe6f9ab265ca2e745c04e1578a0bd8910 Jonas Dreßler <verdre@v0yd.nl>
+    keyboard: Make active key background color a bit brighter
+e4b14d3f80e6335498fb69019d9712cddbad974e Jonas Dreßler <verdre@v0yd.nl>
+    Use the overview gesture for workspace switching during session
+d8628dd3e1b787e7197c2d2a8c19c1ca3f4ec7cc Jonas Dreßler <verdre@v0yd.nl>
+    keyboard: Fall back to true for lastDeviceIsTouchscreen
+1d3417623a755413e935add7f86232b93b592d34 Jonas Dreßler <verdre@v0yd.nl>
+    Handle workspace switching keybinding using the overview
+ccb74672d15f56a79b49e0d82f0d8582178ab18a Jonas Dreßler <verdre@v0yd.nl>
+    style/keyboard: Make key font-size smaller in mobile + horizontal layouts
+78ae1f1adbbbe62b41fda743e4bbeb9606b966af Jonas Dreßler <verdre@v0yd.nl>
+    st/scroll-bar: Port scroll bar scrolling to use ClutterGesture
+26197f794f0de71bc1b2ad9a627ac04beece462e Jonas Dreßler <verdre@v0yd.nl>
+    swipeTracker: Allow making it two dimensional
+6761e6046ede011c0ade8d456d68ec2ab2ce53d8 Jonas Dreßler <verdre@v0yd.nl>
+    keyboard: Allow using extra small font-size for labels of certain keys
+c7a39de9ab486b063b5ac5b95f8e0d52c0879f19 Jonas Dreßler <verdre@v0yd.nl>
+    Use ClutterActor collect_event_actors() vfunc for adding event handlers
+ca065e293c2e1c5c86911c6362f0057203e3968e Jonas Dreßler <verdre@v0yd.nl>
+    overview: Enable 2d gestures for workspace + overview gesture
+1ac74cdbbce62ff7c415bf41d33f120a8457a006 Jonas Dreßler <verdre@v0yd.nl>
+    style/keyboard: Fixup emoji bottom row key sizes a bit
+2fa56c86794cb2a5ab1db67f6651446b4f9a3b46 Jonas Dreßler <verdre@v0yd.nl>
+    keyboard: Remove maybeHandleEvent()
+b32e6c03880eca04793e7dc1e1cb20b39567d480 Jonas Dreßler <verdre@v0yd.nl>
+    overview: Use single finger gestures for navigation when in the overview
+dab3ae227cb409dd6f4972c799e9d83d32542c4d Jonas Dreßler <verdre@v0yd.nl>
+    keyboard: Use character-key styling for zwnj key
+30d9e7bd9dad438e63fb81c69338ed4bb2840895 Jonas Dreßler <verdre@v0yd.nl>
+    keyboard: Make the keyboardBox extend the whole stage
+41273af6ed0f4feb91ec2e54d69ea7b08a7e8152 Jonas Dreßler <verdre@v0yd.nl>
+    workspacesView: Change swipe distance when workspace size changes
+48796ad8c3993d5609436d0da51e244a51aa3540 Jonas Dreßler <verdre@v0yd.nl>
+    Add a bottom screen edge swipe tracker for shell navigation
+d651b7845d98f129b4e630bcd3e1a4355e66ed56 Jonas Dreßler <verdre@v0yd.nl>
+    keyboard: Hide layout switching key in case there's only one layout
+a9fed81f8d9f61a8f575ff6910193d196a4a7868 Jonas Dreßler <verdre@v0yd.nl>
+    lookingGlass: Look at keyboardActor not keyboard container for getting size
+c232157d87f3998986f9a82de506ae3289c04102 Jonas Dreßler <verdre@v0yd.nl>
+    overview: show cover pane during all hide animations
+45e1982cf0391a0163a66b1ed84bfc8a116e63ed Jonas Dreßler <verdre@v0yd.nl>
+    shell-edge-drag-gesture: Tweak thresholds
+58cda96c9ae7e1bb32fb35b17dabdd897fa37f88 Jonas Dreßler <verdre@v0yd.nl>
+    keyboard: Set the input rectangle on OSK allocation changes
+c7acb8a1b811e6ee93eb9d3cb2fb4c9ec35bffcd Jonas Dreßler <verdre@v0yd.nl>
+    keyboard: Introduce a custom ClutterGesture for the OSK
+26bc7ae6194e98ab581458151f1af8eb29f1c8c5 Jonas Dreßler <verdre@v0yd.nl>
+    swipeTracker: Allow interrupting gestures during end animation
+61b4bf2f84bcd064c01782655e202bc9abda0d03 Jonas Dreßler <verdre@v0yd.nl>
+    overviewControls: Make the swipe up gesture workspace move with finger
+78b36d0104adc9c49d979504689dc6f54a00ad47 Jonas Dreßler <verdre@v0yd.nl>
+    cldr2json: Autogenerate mobile OSK layouts for phones
+d4a0698967424d7c9c5b0221174ee8940a2f436c Jonas Dreßler <verdre@v0yd.nl>
+    st/button: Add a getter for the internal click gesture
+5e3eca32f06904c67893740cdc67312d5c7a804e Jonas Dreßler <verdre@v0yd.nl>
+    swipeTracker: Do a better job picking up when animation is interrupted
+a18221e53cc206c19b90d74a4d17f9fd90fb8185 Jonas Dreßler <verdre@v0yd.nl>
+    layout: Add a bottom panel
+6207ab819f9fcfc9f489d739b7431f3c6794351f Jonas Dreßler <verdre@v0yd.nl>
+    windowPreview: Don't report overlay in chrome sizes when its disabled
+b9cbb89b2f998c9e6ed5435bf103b8d56ecb4cb8 Jonas Dreßler <verdre@v0yd.nl>
+    workspace: Hide window preview overlays in phone mode
+a4ed20dd6dcf7a355f2eb599f226d6e683830d55 Jonas Dreßler <verdre@v0yd.nl>
+    overviewControls: Don't add spacing for ws thumbnails if they're hidden
+483accd171c1bcb11129161d724a9eca117d40ca Jonas Dreßler <verdre@v0yd.nl>
+    overviewControls: Don't force show workspaceThumbnails on should-show
+bd2ff9425faa59562aec4ab446665d09dca51f93 Jonas Dreßler <verdre@v0yd.nl>
+    overviewControls: Hide the dash and the workspace thumbnails on phones
+a515df7cb0c5c37151f392a0c590656ada7fda82 Jonas Dreßler <verdre@v0yd.nl>
+    overviewControls: Subtract spacing to dash from appDisplay box
+6f226839cdbf7d0c4b26cc20c3d0ce9620e5d63a Jonas Dreßler <verdre@v0yd.nl>
+    overview: Show appGrid when starting new session in phone mode
+d97ea5b2c61194527e3b0b7b8b0f892d21482a12 Jonas Dreßler <verdre@v0yd.nl>
+    WIP overview: kill fitMode on mobile
+4f3e93fdc8ac746cc292a28e3626021994f4dcd3 Jonas Dreßler <verdre@v0yd.nl>
+    overviewControls: Make workspaces in APP_GRID state larger
+0373bee1693c1db24ce591552b0e180ee031d1b1 Jonas Dreßler <verdre@v0yd.nl>
+    swipeTracker: Don't change animation time depending on nPoints
+8f77992bb3fa64d40c4f0134feb15c0507bfbce2 Jonas Dreßler <verdre@v0yd.nl>
+    overview: Disallow window picker state in mobile mode
+1c15c7029761308cbc0b940e52d2181b72ba9824 Jonas Dreßler <verdre@v0yd.nl>
+    overview: Show overview if it was visible and gets re-allowed
+8ec52c5220944b2c8633476f8f445ed7f7c84f95 Jonas Dreßler <verdre@v0yd.nl>
+    workspace: optimize vfunc_allocate a bit more for mobile case
+111444c1577aad881ad905b36ed22e6ec7220be6 Jonas Dreßler <verdre@v0yd.nl>
+    workspace: Bind border-radius of workspace StWidget to background one
+38426377a08b166eb971a6ee82bc225c42b7495d Jonas Dreßler <verdre@v0yd.nl>
+    don't hide overview when doing certain actions
+72e4faff27e4767b483ed513ba176a1238b01e9b Jonas Dreßler <verdre@v0yd.nl>
+    overview: Don't hide on monitor changes
+efdb705cf587e185f01b6e26af774fea6fb1577d Jonas Dreßler <verdre@v0yd.nl>
+    workspace: Update wallpaper on monitor changes
+8e626e1656a266cb551dcf1b3a2bf56705aa10e6 Jonas Dreßler <verdre@v0yd.nl>
+    appDisplay: Add a new grid layout to use when running on phone
+10451f557d383624f05bcb7f2566ea525b07bf74 Jonas Dreßler <verdre@v0yd.nl>
+    appDisplay: Only hide dash-apps from the grid when the dash is used
+f0c287b001239071d47f54be4aa24383503e73ed Jonas Dreßler <verdre@v0yd.nl>
+    style/app-grid: Make pageIndicators smaller
+71c9258eda8a25788c6a48f6031ffecc33922216 Jonas Dreßler <verdre@v0yd.nl>
+    st/scroll-view: Allow passing NULL as fade_effect
+40259f373a7fdca261395d29b01c7b414570ed20 Jonas Dreßler <verdre@v0yd.nl>
+    iconGrid: Make BaseIcon non-square on phones
+3ed808cac3af0e5c8fde7c69ebc1be5208afcdbb Jonas Dreßler <verdre@v0yd.nl>
+    style/app-grid: Adjust spacing for mobile
+3d1fd9de01403afd4f733c35f1e1dd3cb3b691c4 Jonas Dreßler <verdre@v0yd.nl>
+    style/app-grid: Use "caption" style for app labels
+dcbb4e443038fe7e34d1d3fbc49ad550484e834c Jonas Dreßler <verdre@v0yd.nl>
+    WIP: iconGrid: Also add item-spacing at beginning and end of pages
+05b2d68113c1048f8f47bfd31f2db3d6db6fd3a7 Jonas Dreßler <verdre@v0yd.nl>
+    WIP: appDisplay: ALso make folders non-square
+ae589b6881b22e9ac73eb83ebf3cb8a81a91c006 Jonas Dreßler <verdre@v0yd.nl>
+    iconGrid: Allow for non-square grid items
+1a4bf55185ae4988a33b6aa6cec7be437e9017ef Jonas Dreßler <verdre@v0yd.nl>
+    WIP: Make folder view nice on mobile too
+6a1b7c44c71042f9b094d9eb26308f67fa53c276 Jonas Dreßler <verdre@v0yd.nl>
+    appDisplay: Extend app grid up to horizontal screen edges on phones
+84bc65880e0f8f90ac19f90e1daf04210bc539b5 Jonas Dreßler <verdre@v0yd.nl>
+    appDisplay: Don't auto-switch to first page on phones
+dc266707d276d195a4276880a7dcddc8cc320526 Jonas Dreßler <verdre@v0yd.nl>
+    appDisplay: Don't show running dot on mobile
+c1df50018900e88bfffe76f4c76d347ef92f22d9 Jonas Dreßler <verdre@v0yd.nl>
+    appDisplay: Hide "Pin to dash" button on mobile
+fa621cfa72fd3c98099e0e61ab6fc54e9237dd25 Jonas Dreßler <verdre@v0yd.nl>
+    osk-layouts: Generate mobile and mobile-extended layouts for all languages
+0d022e80f2181e9ddbcd395ef93f34dbeb80d526 Jonas Dreßler <verdre@v0yd.nl>
+    HACK: iconGrid: Never use large icon size
+149f46f68b661aeb0cc541971d83c07a5235514d Jonas Dreßler <verdre@v0yd.nl>
+    osk-layouts/de: Add ä, ö and ü to mobile keyboards
+f38a6fb0ade900b797b52593b03fdf86fdec9ffd Jonas Dreßler <verdre@v0yd.nl>
+    pageIndicators: Hide using opacity when there's only one page
+6bb183d3aa755ddd72c97c2941d6ff45b96c32b4 Jonas Dreßler <verdre@v0yd.nl>
+    osk-layouts: Remove 'ѕ' character from Serbian mobile layouts
+653072486ce83da66cce27594d2a068f4e042804 Jonas Dreßler <verdre@v0yd.nl>
+    overview: Always show app Grid on phones
+51b9bb7f64e268e7ebcda43efd0fb03e0e3b7986 Sohrab Behdani <behdanisohrab@gmail.com>
+    keyboard: Update Persian layout on mobile
+4bab82f415a490418b2f95ba55a2d466445f277d Jonas Dreßler <verdre@v0yd.nl>
+    fix small app folder style
+a9233810bd5d367e035e96713c9b64e6bfd0c0d1 Jonas Dreßler <verdre@v0yd.nl>
+    keyboard: Allow marking keys as insensitive in layouts
+aa16f914dbb037d42d74a7c4842f8d8453a518a9 Jonas Dreßler <verdre@v0yd.nl>
+    improve the rounding of the rounding
+8feb7bfe483eed085eabdb631a6c23d1ee1ea2b9 Jonas Dreßler <verdre@v0yd.nl>
+    osk-layouts: Add mobile layouts for digits/phone/number OSKs
+d991a181483ab910f1533ad496e16d99fd2f81c1 Jonas Dreßler <verdre@v0yd.nl>
+    layout: Add a property to tell whether we're running on a smartphone
+3587fd5d7d96b0c81fc8cd398db431a9d05f5c38 Jonas Dreßler <verdre@v0yd.nl>
+    fixup app folder dialog
+a172a2fcd2aed93991c21008ba30c5b10606b4d3 Jonas Dreßler <verdre@v0yd.nl>
+    keyboard: Show/hide currentLayout rather than currentPage to show emoji OSK
+f5611995c1a98b5b9cb7c89db2887450d2010c3f Jonas Dreßler <verdre@v0yd.nl>
+    layout: Add a 'mobile' css class to uiGroup when on a phone
+dc1925be27fea5f754d772696e89094b56e32527 Jonas Dreßler <verdre@v0yd.nl>
+    am app folder styling
+6f27b4d72647180d7a56a237d1ac07c9dfdaf33e Jonas Dreßler <verdre@v0yd.nl>
+    panel: Handle overview clicks with a gesture instead of events
+7562cda66d3db88aa11af1e25a6b4299e6ac0b09 Jonas Dreßler <verdre@v0yd.nl>
+    keyboard: Move the OSK gesture from individual pages to the layout container
+5ff28b82ef196149e8fe6a6d308d9885899aeadd Jonas Dreßler <verdre@v0yd.nl>
+    lookingGlass: Add debug flag to invert is-phone property
+b6dffc07a4d8911fd21e4fa6d253c74981fa5e9d Jonas Dreßler <verdre@v0yd.nl>
+    am overview icons: fix the spacing between icon and label
+39a4ec2c00fcde7dd8272d9e1a62c27b0a9853f0 Jonas Dreßler <verdre@v0yd.nl>
+    panelMenu: Open menu with a click gesture rather than direct events
+9dffc66287e4ee5483671c2f24104ef210fd39e5 Jonas Dreßler <verdre@v0yd.nl>
+    keyboard: Move popovers up while the OSK is visible
+aa0e41cd5cbc4195a5dbcf6debdbc1c00392f100 Jonas Dreßler <verdre@v0yd.nl>
+    appDisplay: Intersect view box for checking whether coords are inside dialog
+bad61d50d59ae6bece9cd650936b96596345f136 Jonas Dreßler <verdre@v0yd.nl>
+    layout: Add a horizontal css class in case the mobile layout is horizontal
+f4587204a5a0550f8d3122ab33b2f80420a5e455 Jonas Dreßler <verdre@v0yd.nl>
+    style/app-grid: Add a text-shadow to icons
+89b8cb9143d8ded35fb0923850fa7b3c15a9bfac Jonas Dreßler <verdre@v0yd.nl>
+    panel: Add a pull-down gesture to show and hide quicksettings
+6519b528ebccdd41d24b41ccca19bed7765ec0dd Jonas Dreßler <verdre@v0yd.nl>
+    windowPreview: Add a pan gesture for closing windows
+9bb2d69be5827248a3e2d8a2bbca37e37249ce88 Jonas Dreßler <verdre@v0yd.nl>
+    keyboard: Reduce border radius for keys
+5f9ba094d3810e9f1011d93dee82afb41102b59b Jonas Dreßler <verdre@v0yd.nl>
+    shellEntry: add a touch long press gesture to entries
+784b54f92f07892a079d13a6b64b46d493ab4002 Jonas Dreßler <verdre@v0yd.nl>
+    appDisplay: Use existing function for check whether click was inside dialog
+06c289adc99d6f4070980b7f34615cde59963d6e Jonas Dreßler <verdre@v0yd.nl>
+    workspaceThumbnail: Don't keep workspaces alive
+dd51df2a603b4ef096cf130390aacd3523789991 Jonas Dreßler <verdre@v0yd.nl>
+    windowManager: Use reorder_workspace() for insertWorkspace
+65a0a50430f9a7181499d8a61d1a53d75cbd75ad Jonas Dreßler <verdre@v0yd.nl>
+    windowManager: Refactor workspace tracking
+af1385b1f3e06ad96d8d588579e0e424510b22fa Jonas Dreßler <verdre@v0yd.nl>
+    windowManager: Make workspaceTracker public
+94cc5dbad06ccd7f4da4d1bf8efe07a7151f1439 Jonas Dreßler <verdre@v0yd.nl>
+    windowManager: Add single window workspaces with only a maximized window
+b6ca99fc6c3bf269b6505186f1a7b855b1e643cd Jonas Dreßler <verdre@v0yd.nl>
+    appDisplay: Use new single window workspaces for opening apps
+2751f43c4bad3c6b94fba7ec065670178ee4ea67 Jonas Dreßler <verdre@v0yd.nl>
+    layout: Update workspace work areas immediately
+a96884c7c1be49964cdf035d63d171bd12facd3c Jonas Dreßler <verdre@v0yd.nl>
+    windowManager: Add app opening animation for single window workspaces
+9c85b881ecc933568a3b2a150279590cd99e69a1 Jonas Dreßler <verdre@v0yd.nl>
+    windowManager: Add a window closing animation for the mobile case
+869a6872073f6000690395fbebe9bad43d1c9937 Jonas Dreßler <verdre@v0yd.nl>
+    windowManager: Work around startup notifications never going away
+9b9eadeaa3e4d36ed12330ac732284144052682f Jonas Dreßler <verdre@v0yd.nl>
+    Add a SensorDaemon dbus service
+a7d4856ed08bc1d1b004b269720d5f4246583cbd Jonas Dreßler <verdre@v0yd.nl>
+    layout: Make information whether shell is starting up public
+fd85e3264aba4b5566102060882f1b75000c6ed2 Jonas Dreßler <verdre@v0yd.nl>
+    sensorDaemon: Add module to power off screen on proximity
+35a2b260f06275332bc243ce4303f9ef1535aad5 Jonas Dreßler <verdre@v0yd.nl>
+    windowManager: Don't enter overview on zero windows while starting up shell
+1f76f5f960e29a9dac043aa4294c706bdeab6139 Jonas Dreßler <verdre@v0yd.nl>
+    objectManager: Emit object-removed before removing the object from our store
+d8532acbe325566ca89ebb68c1115827bc4bc0bf Jonas Dreßler <verdre@v0yd.nl>
+    workspace: Hide backgrounds with single window workspaces
+621d348c81125c875424fd36f78eaf90ca693d61 Jonas Dreßler <verdre@v0yd.nl>
+    sensorDaemon: add calls monitoring
+46e2b6b87c408ed88d0874d0607d68f6faf6e57c Jonas Dreßler <verdre@v0yd.nl>
+    overview: Show wallpaper behind overview with single window workspaces
+d3a4a7a07998dc2db5761630b756781c66113cd9 Jonas Dreßler <verdre@v0yd.nl>
+    lightbox: Add callbacks when done
+c0f8db671ec4304c807958622d262cc11245077e Jonas Dreßler <verdre@v0yd.nl>
+    overviewControls: Update wallpaper on monitors-changed signal
+abdb81b2e303e129fe1f663fca20f25f7639edb4 Jonas Dreßler <verdre@v0yd.nl>
+    lightbox: Actually stop events
+07cf0a4f05d210b05792b29e9cb2d1d46b4df176 Jonas Dreßler <verdre@v0yd.nl>
+    Use single-window-workspaces when running on phone
+719b9cc701e06fd7703962e7a93385d13c61ff71 Jonas Dreßler <verdre@v0yd.nl>
+    screenShield: Remove some outdated code
+6fd587ef3fcd47e25e4dfd870e8c11336f510c76 Jonas Dreßler <verdre@v0yd.nl>
+    style: Make the overview search entry transparent
+60688dafaf436e9f876507734301fc5e7f3ca4eb Jonas Dreßler <verdre@v0yd.nl>
+    screenShield: Rename to CURTAIN_SLIDE_TIME to SHIELD_SLIDE_UP_TIME
+1b278e2c8bc0315582cb2e37395a85dc0dbccfe8 Jonas Dreßler <verdre@v0yd.nl>
+    style: Make appGrid items transparent
+caeadbe3371cd07e1998e64e678623f932f25e80 Jonas Dreßler <verdre@v0yd.nl>
+    screenShield: Remove unneeded check
+61c34c1b90deb9d9ed5e49adc84f918488f528d9 Jonas Dreßler <verdre@v0yd.nl>
+    am somewhere window manager app animation
+9d24a88cea1b610bf9720ef48ddab9b470541194 Jonas Dreßler <verdre@v0yd.nl>
+    screenShield: Refactor slide-up animation on deactivate()
+7953f65efa2cd4a79c929af2906095927edf6b29 Jonas Dreßler <verdre@v0yd.nl>
+    windowManager: Fix another fallout bug
+2a14855757985c67bcd42d20b3ca0dabe7f25f0d Jonas Dreßler <verdre@v0yd.nl>
+    screenShield: Don't try to give dialog key-focus after slide-up animation
+761a4bb2620516ec6dc08e3a36feaf5f2cb3384e Jonas Dreßler <verdre@v0yd.nl>
+    windowManager: Properly update the fresh workspace behind us
+c91d040e8ab68c6ba45551da70f28dc358e4dccc Jonas Dreßler <verdre@v0yd.nl>
+    screenShield: Stop hiding/showing the pointer when turning off/on screen
+a315d87764a93c23dde4ec80b33762c4eb5ece9f Jonas Dreßler <verdre@v0yd.nl>
+    windowManager a small thing
+6f785648bd04b5c222aa60dad332da83072170c6 Jonas Dreßler <verdre@v0yd.nl>
+    screenShield: Don't reset the screenShield when unlock failed
+14bfbc4a509c68ef3f66b859e2f6152a3d121f8e Jonas Dreßler <verdre@v0yd.nl>
+    windowManger anotehr small thing
+eb2265ff54b39ec39f0074ce835d1c136874bb91 Jonas Dreßler <verdre@v0yd.nl>
+    unlockDialog: Always move focus into authPrompt when it doesn't have focus
+c96561bd22b0f70fae93bf9249f0928d2b130f43 Jonas Dreßler <verdre@v0yd.nl>
+    windowManager: Open new windows on the adjacent workspace rather than end
+d1fed4b6c5a0461a15120f8c66f6bc798ce6197f Jonas Dreßler <verdre@v0yd.nl>
+    panel: Use different items when on mobile
+e5c99fbca56a8c4ded6dc3bcbeee4f81716b9f50 Jonas Dreßler <verdre@v0yd.nl>
+    style/search: Make the details of search results a bit brighter
+fcc4f8a93163f07291fd605e54cf205c75026df7 Jonas Dreßler <verdre@v0yd.nl>
+    unlockDialog: Don't reset unconditionally in _ensureAuthPrompt()
+7f6cbdf5d2fe096ac3b262da713b6e8b0196ae04 Jonas Dreßler <verdre@v0yd.nl>
+    boxPointer: Allow making box fullscreen
+bac8aea96b79e68c415bfb5dfefe9290cca8d894 Jonas Dreßler <verdre@v0yd.nl>
+    windowManager one more small thing
+070bd41b8803255af4121fcfebca87760d95ef0e Jonas Dreßler <verdre@v0yd.nl>
+    style/panel: Change the panel for mobile
+2497eb19ef47cce7452e38eca452f7f32f6fe1ee Jonas Dreßler <verdre@v0yd.nl>
+    style/search: Improve look of results on mobile layouts
+e764a9ffabdcffefff4e67d59e7a870c55759971 Jonas Dreßler <verdre@v0yd.nl>
+    inputMethod: Remove emulated input method events
+6574124934df9102289f1efcc2971a0fc8572639 Jonas Dreßler <verdre@v0yd.nl>
+    quickSettings: Allow setting a -1 column span for full width
+ace7c6de677798327d2902ffa459ef80f20cc258 Jonas Dreßler <verdre@v0yd.nl>
+    windowManager: One more little update
+8b89eeefa5ebeebf3b69e148337d34c647eb7a61 Jonas Dreßler <verdre@v0yd.nl>
+    dateMenu: hide the indicators
+e50ea08f3609bd1f48f54e956a12b9e25e664914 Jonas Dreßler <verdre@v0yd.nl>
+    js/iconGrid: Decrease default size for BaseIcons to 64
+721b11ac989cf1f5dec553a1ef096fc684d62dca Jonas Dreßler <verdre@v0yd.nl>
+    move modals a bit upwards
+c7e3fd36c42b97e95148a609e7f9bc59f469784b Jonas Dreßler <verdre@v0yd.nl>
+    lightbox: Animate in using EASE_IN
+1ec26e9c214908d8f785b960f0ed145629d6b38a Jonas Dreßler <verdre@v0yd.nl>
+    quickSettings: Set number of columns via CSS
+a53b9852cb15a75b924f3e81ff66b61a71a9ab66 Jonas Dreßler <verdre@v0yd.nl>
+    windowManager: fix another small thing
+7386ed8e28f71baa98aa921fbed86b4891d14d78 Jonas Dreßler <verdre@v0yd.nl>
+    status/keyboard: Force hide the indicator
+c0d33ccb2ab6143b2bf210c6d9075869ddbde59b Jonas Dreßler <verdre@v0yd.nl>
+    js/search: Hide the scrollbar
+392cb4343bececa426ee23d404a7f94a2fe5c10e Jonas Dreßler <verdre@v0yd.nl>
+    make popovers a little smaller for mobile
+e5d71fb8d70db8716593560536bea7a1af7782e6 Jonas Dreßler <verdre@v0yd.nl>
+    shellDbus: Disallow grabbing of power key
+f01c7af3ba580e63d5b69790d2a3ee31faf7bef9 Jonas Dreßler <verdre@v0yd.nl>
+    quickSettings: Use 4 columns when using a horizontal phone layout
+01fcebb639d06bf7978fb3ea563b5a5dd83cd10d Jonas Dreßler <verdre@v0yd.nl>
+    windowManager: not supper happy about this
+d2e19eae4e590bfda374ea6783e24e6001729fe2 Jonas Dreßler <verdre@v0yd.nl>
+    sessionMode: Always move clock to the left
+07bfeb658097c53be10b48d08a41a73f41fd903b Jonas Dreßler <verdre@v0yd.nl>
+    search: Align search results status message with fixed margin top
+7818b29408c728b974ddc366fec8e2e6e2140b3c Jonas Dreßler <verdre@v0yd.nl>
+    style: Add some left/right margin to modal dialogs
+fd7cdd24b29d97f0635bb6f318cdfe7118ece5b2 Jonas Dreßler <verdre@v0yd.nl>
+    move OSDs up to screen top
+a71f80e9d12518ad431bd279f32effdedb43342f Jonas Dreßler <verdre@v0yd.nl>
+    network: Add a second indicator for secondary modem connection
+10b1440873900365ee0f2d2d73b5a3e01b62bf3d Jonas Dreßler <verdre@v0yd.nl>
+    st: performance improvement about style changes that should be correct
+4ed241a4cee9a9ea60734b994c998c64e7c9d1ad Jonas Dreßler <verdre@v0yd.nl>
+    network: Add infrastructure for tracking a secondary connection
+b0019abf35f0ee997ba5fd7420a4d4076c4c6151 Jonas Dreßler <verdre@v0yd.nl>
+    workspaceThumbnails: Don't create them when showing overview
+ec0f40a3ebf0a14d7d0460d4a247efecedcfaf5e Jonas Dreßler <verdre@v0yd.nl>
+    Revert "network: Add infrastructure for tracking a secondary connection"
+0c0736742fb75d0633853c91b37f2afcd0cdc337 Jonas Dreßler <verdre@v0yd.nl>
+    boxpointer: Don't use get_allocation_box()
+e3bd031a4690710bfcbb74dd8c462ad86cd9733c Jonas Dreßler <verdre@v0yd.nl>
+    network: Ignore more NM device failures
+90e032f1a33454420c4b2c7cd174c7598f4e6d72 Jonas Dreßler <verdre@v0yd.nl>
+    boxpointer: Stop drawing the custom border
+ad472f32c2e6eb9680bf83dac509c16ff8b6bd53 Jonas Dreßler <verdre@v0yd.nl>
+    network: Actually auto-connect wwan instead of just showing settings panel
+c598cf7f8429394d7669a434f065f20ca7b979e5 Jonas Dreßler <verdre@v0yd.nl>
+    style: Remove most box shadows
+649000d1aef2f8f5b3f378790484d4a645e45bfb Jonas Dreßler <verdre@v0yd.nl>
+    iconGrid: Emit ::pages-changed signal from a MetaLater
+76fffda1da6e913470cf2106b8f4d982d5fa0ebc Jonas Dreßler <verdre@v0yd.nl>
+    popupMenu: Handle calls to activate() without passing event
+566445b8588cfd1b33f44588d435e3bc22b10f26 Andrei Zisu <matzipan@gmail.com>
+    schedulingManager: Improve animation smoothness
+060976e8fd0406fbc3654fefe77c52322aa0191d Jonas Dreßler <verdre@v0yd.nl>
+    powerManager: Add a power manager module to handle power states and events
+6f54f3a155f610b2557dc1ed54a790ae053b9b6c Jonas Dreßler <verdre@v0yd.nl>
+    powerManager: Add an interactive menu for power on long press of button
+b00abf5de6de0b2178def60b52aeea98c57759d3 Jonas Dreßler <verdre@v0yd.nl>
+    Add a dbus service for automatic brightness adjustment
+9e6a9e918b1834b0a55a4cc3335a6ee87b371cf7 Jonas Dreßler <verdre@v0yd.nl>
+    status/brightness: Move to our own auto brightness
+62873eb713bffc3f622f4b6db3e86b69ac06c760 Jonas Dreßler <verdre@v0yd.nl>
+    powerManager: Dbus time out after 2 seconds already for sensors
+985ae7db0276756a37d0bd9a3d490909e3591ee3 Jonas Dreßler <verdre@v0yd.nl>
+    powerManager: Never suspend on power button presses for phone
+3dcd4b677de82b5958c9923e02ecc40d7b2a30c8 Jonas Dreßler <verdre@v0yd.nl>
+    misc/loginManager: Add support for hibernating via logind
+bcd900b0c681db6211491e2d12918f0e25412bf0 Jonas Dreßler <verdre@v0yd.nl>
+    misc/systemActions: Suspend via our own power manager
+75d4e5f20268be6cf01eabd72c2a86b41c3598e7 Guacamolie <guac@amolie.nl>
+    screenShield: Use keybinding API
+80e2ec67de7a3a37740cf43f85e5ac4caf9b3388 Jonas Dreßler <verdre@v0yd.nl>
+    Merge branch 'mobile-fullscreen-quicksettings-48' into gestures-plus-property-48
+79b7c296de95a1a0d67194399a518493a459b358 Jonas Dreßler <verdre@v0yd.nl>
+    Merge branch 'mobile-app-grid-new-48' into merge-important-stuff-48
+334d13b2ed5b6405ab998461f076ffb8ed8c7ea6 Jonas Dreßler <verdre@v0yd.nl>
+    Merge branch 'quicksettings-pull-down-48' into gestures-plus-property-48
+2ff318ab25f3229c252a4a839bfa040be0f14766 Jonas Dreßler <verdre@v0yd.nl>
+    Merge branch 'per-window-workspaces-48' into merge-important-stuff-48
+60f31f14a7e7bce28cb0d443b75c23cab1598233 Jonas Dreßler <verdre@v0yd.nl>
+    Merge branch 'power-manager-48' into gestures-plus-property-48
+86ff3ad049356a6ad180d2e38a44ebcc10a5f78a Jonas Dreßler <verdre@v0yd.nl>
+    Merge branch 'window-closing-gesture-48' into merge-important-stuff-48
+5bcaecee449a2be29f2a2d05cd3fa7db5d033917 Jonas Dreßler <verdre@v0yd.nl>
+    Merge branch 'mobile-osk-48' into merge-important-stuff-48
+47377382cf82005ffa86df1f74ae521d818ede2a Jonas Dreßler <verdre@v0yd.nl>
+    messageList: Add swipe gesture to close notifications on touchscreens
+f977f49a8433cdd7b619df5fa5c9670bfc996f40 Jonas Dreßler <verdre@v0yd.nl>
+    messageTray: Add a pan gesture to hide notifications
+5adba54de5147e9da6151c75c4721d3f8517fa22 Jonas Dreßler <verdre@v0yd.nl>
+    messageTray: Auto-expand message banners if last input was a touchscreen
+680ce35f978186c4b0fac91d1e5733c3c52f9694 Jonas Dreßler <verdre@v0yd.nl>
+    calendar: Add a simple pan gesture to scroll notifications
+9a1674953574ec70bb98b2fa13f3067fcaa0df0b Jonas Dreßler <verdre@v0yd.nl>
+    style: Make notification title/time color a bit brighter
+ff48a919083357c7b036a2c693defd26f91e6154 Jonas Dreßler <verdre@v0yd.nl>
+    messageList: add a close gesture for groups
+09218f577e34caaf2e066d0065c9b02847988a45 Jonas Dreßler <verdre@v0yd.nl>
+    theme: Give scrollbars some margin
+ffaf6b92bfd5a9b25a3ff33d7e53f963a0312599 Jonas Dreßler <verdre@v0yd.nl>
+    messageList: Don't use overlay scrollbars
+a7f90ade4a0842b849115be946ca0d02f54772f9 Jonas Dreßler <verdre@v0yd.nl>
+    quickSettings: Move notifications into the quick settings
+32cfc6cd23ea3e29bdafadaf73679b8885932ae6 Jonas Dreßler <verdre@v0yd.nl>
+    theme: Make mpris control buttons a bit smaller
+a6350398d27e172fca4688898453c568deb30f5a Jonas Dreßler <verdre@v0yd.nl>
+    status: Add a do-not-disturb quicksetting
+933a1258279e1c24d8c2ae80df28b092aa91c496 Jonas Dreßler <verdre@v0yd.nl>
+    WIP: change the looks of the quicksettings+notifications panel
+c44637156413692cf9455ea98a33158bd941e8a1 Jonas Dreßler <verdre@v0yd.nl>
+    style: Lower the vfade margin a bit
+0c100d6a2c34c1dbe66b34c15ba48ee1ea0df4d1 Jonas Dreßler <verdre@v0yd.nl>
+    panel: Decrease left/right padding for the clock
+a7e281bda1b8d6625aafff497847bd04d19f5de1 Jonas Dreßler <verdre@v0yd.nl>
+    messageTray: hide notification banners on screen shield
+c30579fe25dfeeeb88660b017154bce533527d9e Jonas Dreßler <verdre@v0yd.nl>
+    quickSettings: Add a custom click gesture for closing menu
+c45b773b72898e45ced5f8affbe55a8b1ec9e55e Jonas Dreßler <verdre@v0yd.nl>
+    unlockDialog: Make the click gesture behave well
+460a719b8888371e933dd7691703c457c8530657 Jonas Dreßler <verdre@v0yd.nl>
+    style: Make auth password entry smaller on mobile
+7ff65497998a739a9c5303c88844af3cd1774f2b Jonas Dreßler <verdre@v0yd.nl>
+    style: reduce unlock and login screen dialog widths to fit mobile
+23290762e6a236cff4f175de51a0100af67bc5fe Jonas Dreßler <verdre@v0yd.nl>
+    unlockDialog: Hide switch user button on mobile
+aa0814988ef85e0e185ba92bca64c7499122ec2d Jonas Dreßler <verdre@v0yd.nl>
+    unlockDialog: Move the switch user button out of the swiped box
+fa06c95679f7d80da95b5408b2f3e68c538d4620 Jonas Dreßler <verdre@v0yd.nl>
+    unlockDialog: Don't show notifications in prompt mode
+0c130c565e81bfe95d8bca62f16afb46811e53ba Jonas Dreßler <verdre@v0yd.nl>
+    unlockDialog: Expand the stack to the whole screen
+4b236bffde135c760810e5606c9a90dfba7abab7 Jonas Dreßler <verdre@v0yd.nl>
+    authPrompt: Introduce a keypad to input numeric pins to unlock
+903056807bbdd14192ce14723c1851a03429de63 Jonas Dreßler <verdre@v0yd.nl>
+    authPrompt: Hide user info on phones
+aece3e1f3fa58a3f24e5dcb1c9b9b4aa8db794a4 Jonas Dreßler <verdre@v0yd.nl>
+    unlockDialog: Introduce an emergency button to trigger the calls app
+be13d9eacc1d6377b20e2f6d341c2d2090ff0db2 Jonas Dreßler <verdre@v0yd.nl>
+    authPrompt: Allow hiding the entry
+0975e47cd18b13060f0894ecf45b59e64c76fe8e Jonas Dreßler <verdre@v0yd.nl>
+    unlockDialog: Replace entry with other one on phones
+b95f26f4fe78207ba6bcd3f4b9a836cbcc950ad5 Jonas Dreßler <verdre@v0yd.nl>
+    hack: use ellipsize to keep authprompt size sane
+f2eeeb43928df002a74386461c62c09ed16d5560 Jonas Dreßler <verdre@v0yd.nl>
+    unlockDialog: make the translation look nice
+d372a171dfc5c668f51814a9b85bbf23125bebae Jonas Dreßler <verdre@v0yd.nl>
+    unlockDialog: Introduce a digit indicator for pin unlock
+1ab99a6c5fe991e4611d8af053c6ec5185ad68f1 Jonas Dreßler <verdre@v0yd.nl>
+    authPrompt: make it look okay on mobile
+0a5fc42210553f30de6a3ef7f59f3a57ba01066b Jonas Dreßler <verdre@v0yd.nl>
+    unlockDialog: make the pin indicator wiggle
+7a4715a0c106086ccdc1ccd5abeccc5b5dcb2e4b Jonas Dreßler <verdre@v0yd.nl>
+    screenShield: Add lockscreen overlays
+7c57a99b30537c2b52d64f1f2d82f1a64e873cdd Jonas Dreßler <verdre@v0yd.nl>
+    screenShield: Use fake lockscreen overlay for calls windows
+e40d81fa41a53b3d7c5b95ce8a91b0c7a76bebf3 Jonas Dreßler <verdre@v0yd.nl>
+    screenShield: Make the translation-y reveal animation happen on main actor
+73fcb28f59bb7866cceec7dd9cb5f05ad20d6163 Jonas Dreßler <verdre@v0yd.nl>
+    iterate
+2730d9a7d7afea82a2bf76cce69decba477b7ffa Jonas Dreßler <verdre@v0yd.nl>
+    screenShield: don't do the full lockscreen overlay behavior yet
+576d731f08f51261618e33307abdf896307d4c8c Jonas Dreßler <verdre@v0yd.nl>
+    unlockDIalog: also switch to calls app when its already focused
+eb65524840702236fb74c1ccfd2ed0e5d97a51d2 Jonas Dreßler <verdre@v0yd.nl>
+    start with moving message list to unlock dia
+865c5ad1f485ce6a14877c55837f52f74971dade Jonas Dreßler <verdre@v0yd.nl>
+    implement unlock dialog mockup part 1
+26e3136376f7d4e8e0c9c1eb115e663362699265 Jonas Dreßler <verdre@v0yd.nl>
+    mockups part 2
+52fcbc61c723ca26f7ec6da703e7f1fcffd8f531 Jonas Dreßler <verdre@v0yd.nl>
+    more unlock dia
+be6fee270b02fb453bdbe7245d7be48baaed4b5c Jonas Dreßler <verdre@v0yd.nl>
+    sessionMode: Formally allow notifications on lockscreen
+724f280e377bbb973cf863a38f36fec79c816eef Jonas Dreßler <verdre@v0yd.nl>
+    unlockDialog: Replace notifications with shared widget from calendar
+a165bc95493191a3c48f250191bc14e45ebb0971 Jonas Dreßler <verdre@v0yd.nl>
+    messageList: Apply privacy policy for notifications when on the lockscreen
+641b64dd945a22bdb490de06781f1d438a80501f Jonas Dreßler <verdre@v0yd.nl>
+    theme: Make notification-card background color transparent-white-ish
+c84a9834da073d19c98c1216a035b108b7cf9803 Jonas Dreßler <verdre@v0yd.nl>
+    try a differnent prompt style
+14cbfafcce381db4895480bccb26a4bb1f576588 Jonas Dreßler <verdre@v0yd.nl>
+    layout: Only show bottom panel when running on phone
+3a803b893ad4f234b7ee64084f10d8d57d6dd1a1 Jonas Dreßler <verdre@v0yd.nl>
+    more pin entry (and add loading animation)
+547d7cfe9003cafb92c9cfbae3f4f1629580d7e6 Jonas Dreßler <verdre@v0yd.nl>
+    workspace: Move window preview close gesture to workspace
+6b2fc12d550e8f2123147ce9ca010f46cff02af6 Jonas Dreßler <verdre@v0yd.nl>
+    more unlock
+44d5fb64aa0f16f0658c7d0751f1776045bd0312 Jonas Dreßler <verdre@v0yd.nl>
+    overview: Glue the bottom panel to workspaces
+6e5c4bc8fcc74b005b29047c0417647d77a4428f Jonas Dreßler <verdre@v0yd.nl>
+    am unlockDia
+d02f265bbd0474bc28ee9e25793a9fe035ed6b24 Jonas Dreßler <verdre@v0yd.nl>
+    re-show windows when they show dialog after closing
+250e7f34ff49985b8ce9d2f1494691d884cafeac Jonas Dreßler <verdre@v0yd.nl>
+    set forward_event_while_grabbed
+30eccc6c4629e972d05a8b9e8dd18408caa0cd11 Jonas Dreßler <verdre@v0yd.nl>
+    windowManager: Add bottom panel to app startup animation
+050b002607beeb04f73d248abd53c25181189674 Jonas Dreßler <verdre@v0yd.nl>
+    unlockDialog: Fix a bug where swipe tracker doesn't react
+823b4dd7da89b7a0a14860a166ce2f440a93ab89 Jonas Dreßler <verdre@v0yd.nl>
+    windowManager: Introduce a zero-open-windows property
+04a990d6b0911815d7a04c438d76575a1cec588b Jonas Dreßler <verdre@v0yd.nl>
+    authPrompt: Set status back to VERIFYING after failure
+d947061bdaf981976277fe4a167fcabd5169f66d Jonas Dreßler <verdre@v0yd.nl>
+    overview: Special case the empty workspaces state on mobile
+0e94fac7f6dab4e361f6f6531207962076075420 Jonas Dreßler <verdre@v0yd.nl>
+    authPrompt: Don't allow clearing while verification is in progress
+38cd8abb3d4463657887bbad20a9591c423ed032 Jonas Dreßler <verdre@v0yd.nl>
+    overview: Focus search no matter where the entry is clicked
+323a8737cddb964383b9531b9e9203910d54ae1e Jonas Dreßler <verdre@v0yd.nl>
+    authPrompt: Animate the message height in and out
+c7bbfebd1bc4cdebce03466341e8f32f60683174 Jonas Dreßler <verdre@v0yd.nl>
+    overview: also show non attached modal dialogs
+509df352dc1f7834f6f6cf598dd8075ac27c441a Jonas Dreßler <verdre@v0yd.nl>
+    authPrompt: filter out the generic password wrong error message
+66b7912b5d27ba11cb396cd61a92e3c04d26ab1c Jonas Dreßler <verdre@v0yd.nl>
+    overview: Add shadows to workspaces
+da072ac6a80b62b495878ed1917c5d3dea3ae4ff Jonas Dreßler <verdre@v0yd.nl>
+    improve loading animation of pin indicator
+af3296374f7cc13aa6141697e5e23bd78074e10e Jonas Dreßler <verdre@v0yd.nl>
+    keyboard: Add the bottom panel to the OSK
+48fc66a0249075b19b4bef82af1bda0db54cd380 Jonas Dreßler <verdre@v0yd.nl>
+    authPrompt: Move resetting on ESC into unlock dialog
+9308acc3004f07eeb4a07b1d3f65a86e49994d96 Jonas Dreßler <verdre@v0yd.nl>
+    try to improve startup animations more
+d35b99c7286d77ed57c18078e9b7c019c23792c3 Jonas Dreßler <verdre@v0yd.nl>
+    animation: Don't show spinner when not hiding it
+c0459f20496380637048e946749d1df4c558ed25 Jonas Dreßler <verdre@v0yd.nl>
+    try to fix zero-workspaces issue
+760c4bab41030e5a6bfc3a1c7a1399e4c12c579d Jonas Dreßler <verdre@v0yd.nl>
+    unlockDialog: Avoid cancel() on the authPrompt
+17b40101e0be78ed7be1eeb7263e2543095de199 Jonas Dreßler <verdre@v0yd.nl>
+    search: Remove prepareToEnterOverview
+5bfd248b360c394c33ee78c1e96eddedd7a3bf22 Jonas Dreßler <verdre@v0yd.nl>
+    various improvements to auth dialog
+5a4ef55a1f05c53fd0957f8ad1ee0f03120f4a14 Jonas Dreßler <verdre@v0yd.nl>
+    overview: Remove the coverPane
+7e51afce598ca332e1340dc193fb4c1242c4fadf Jonas Dreßler <verdre@v0yd.nl>
+    authPrompt: Fix using more than one finger on the keypad
+87c73fb2a8647595a495b690275aa89a6676f968 Jonas Dreßler <verdre@v0yd.nl>
+    appDisplay: Disallow dragging running apps from dash via _canAccept()
+d7096cf362c14fd0a1a4b9dbe3cc2666aa5dbfd2 Jonas Dreßler <verdre@v0yd.nl>
+    unlockDialog: Close the auth prompt when display turns off
+5e5214e7a9b0a929ae6597140c12943f72044ff1 Jonas Dreßler <verdre@v0yd.nl>
+    appDisplay: Allow creating folders from apps dragged out of folders
+951a7771fe66f57eb5fc6b2b94115bcc695519ab Jonas Dreßler <verdre@v0yd.nl>
+    style/unlockDialog: Remove horiz margin from clock-notifications-box
+72dfde3db31cb4e28bc33ef3767044795ea616f0 Jonas Dreßler <verdre@v0yd.nl>
+    untangle it all
+f554b374eef557116c5453df9a57aba8d8e01f96 Jonas Dreßler <verdre@v0yd.nl>
+    style/unlockDialog: Lower the spacing between the date and the time
+346b8a7e0e5fbc70ad93acea217895075252f054 Jonas Dreßler <verdre@v0yd.nl>
+    appDIsplay: MOve redisplaying to APpDisplay
+8e04ecc1db0d43ce34ed37b5f64be89c533ea03e Jonas Dreßler <verdre@v0yd.nl>
+    appDisplay: Filter out duplicates from folders
+485331783eccf13151702a83039392faf5f1f66b Jonas Dreßler <verdre@v0yd.nl>
+    appDIsplay: cheaply work around set_mapped() crash
+b8cccf004876b0f2d5160de49ce2cecc3cabe362 Jonas Dreßler <verdre@v0yd.nl>
+    Merge branch 'mobile-entries-48' into mobile-shell-devel-48
+e2c23d975f0140db5cd27c74736d7f58bafe6314 Jonas Dreßler <verdre@v0yd.nl>
+    Merge branch 'small-things-48' into mobile-shell-devel-48
+27a0b1decbbf8c18a4c9645ccb24c7f48085e6ff Jonas Dreßler <verdre@v0yd.nl>
+    Merge branch 'mobile-panel-48' into mobile-shell-devel-48
+6220fff45807bdde6a2f74f66c1aabd92c6c2d09 Jonas Dreßler <verdre@v0yd.nl>
+    Merge branch 'mobile-search-48' into mobile-shell-devel-48
+4980e4e3c48b6dbc79da88c9567911cd81445611 Jonas Dreßler <verdre@v0yd.nl>
+    Merge branch 'mobile-dialogs-48' into mobile-shell-devel-48
+2426284e61b085d8776a9883f274426c456242e7 Jonas Dreßler <verdre@v0yd.nl>
+    Merge branch 'mobile-osds-48' into mobile-shell-devel-48
+2d41784a1f88ab2135d57b1a2db54b0a81b3393a Jonas Dreßler <verdre@v0yd.nl>
+    Merge branch 'mobile-lockscreen-48' into mobile-shell-devel-48
+e6a22aa689dad5d117ce5cee58afeaa8ab61eb73 Jonas Dreßler <verdre@v0yd.nl>
+    Merge branch 'cheap-performance-improvements-without-48' into mobile-shell-devel-48
+31b9792a174b81e6df9b87e90c1b245a941c6515 Jonas Dreßler <verdre@v0yd.nl>
+    Merge branch 'fix-potential-queue-relayout-error-48' into mobile-shell-devel-48
+35686f24bc1266090ba6a0d717c784f541d10d08 Jonas Dreßler <verdre@v0yd.nl>
+    Merge branch 'mobile-network-indicator-48' into mobile-shell-devel-48
+d2000b0cc0d18b43f05bca3429db762edf67528b Jonas Dreßler <verdre@v0yd.nl>
+    Merge branch 'scheduling-manager-48' into mobile-shell-devel-48
+8128be65a96df67346ab1957d3074b6f7407f76a Jonas Dreßler <verdre@v0yd.nl>
+    dnd: Pass target actor that accepted in drag-end
+37cb70987a78bd7471000ba7137eb588c46f7125 Jonas Dreßler <verdre@v0yd.nl>
+    appDisplay: Special case drags to workspace
+1127430336b28cc11834e7f880c5835469d1b977 Jonas Dreßler <verdre@v0yd.nl>
+    iconGrid: Work around the problem of missing items on first run
+55e430d3e0f03b2999fcdd54e77d9f86c80994a2 Jonas Dreßler <verdre@v0yd.nl>
+    special stuff for more dnd hacks
+06e7205fe650bc45b72c63ada708063af10ffe49 Jonas Dreßler <verdre@v0yd.nl>
+    swipeTracker: make everything faster
+7a35ae07974212da22fbc5c9b2ab1d5ed404fdb1 Jonas Dreßler <verdre@v0yd.nl>
+    swipeTracker: make pickupOnPress behavior configurable
+413498e159c982672198c24cf527b621a99e246f Jonas Dreßler <verdre@v0yd.nl>
+    overview: Disable pickupOnPress behavior for overview gestures
+ccca42b71f29340d93189d5272f7765ec414cea2 Jonas Dreßler <verdre@v0yd.nl>
+    unlockDialog: Remove the camera lockscreen overlay again
+0266f6aaddf4827b8d66d08012932fdde380e23d Jonas Dreßler <verdre@v0yd.nl>
+    Remove lots of debug logging
+5154d5c0c2a43e34485eb318a9003e2ce2752f82 Jonas Dreßler <verdre@v0yd.nl>
+    st/viewport: HACK: work around some bug with size calcualtion
+5876d26c46558c3a57ed56569f9080a16692ba63 Jonas Dreßler <verdre@v0yd.nl>
+    overview: keep around clones for open windows
+95caa9806652282b280467c1d9be1b669a54f30a Jonas Dreßler <verdre@v0yd.nl>
+    keyboard: Don't resize aliendalvik windows
+16d012fc2b5cb396f8160091670f5cf98aefb262 Jonas Dreßler <verdre@v0yd.nl>
+    keyboard: Use wl-text-input text deletion for Aliendalvik windows
+2decc8011f8c68f94b4484983c66e9e2c525d534 Jonas Dreßler <verdre@v0yd.nl>
+    layout: Return EVENT_PROPAGATE in hot corner event handling
+3817017929173e2a8cc6084af1326c9770b40f64 Jonas Dreßler <verdre@v0yd.nl>
+    st/image-content: Don't force preferred content size to texture size
+84ac9bbda2a18b44e1a0ec2ba67a5b3c348640b3 Robert Mader <robert.mader@collabora.com>
+    shell/app: Filter out unmapped windows
+618fa978478bf87c8f0026fb50a893d5291a327a Robert Mader <robert.mader@collabora.com>
+    js: Filter out unmapped places from various places
+f1232f65dfb1488e8e778714cb0caba66316b89f Jonas Dreßler <verdre@v0yd.nl>
+    Don't create new workspace for the gstreamer recorder window
+9b7d1c6c5de7391f8c72ab8ce4aba94243630e9f Sebastian Keller <skeller@gnome.org>
+    loginManager: Use signal argument to detect preparing for sleep
+f8ed8b06073435fe05b71aabb878343797da20a4 Jonas Dreßler <verdre@v0yd.nl>
+    Adapt README for gnome-shell-mobile
+c5f730256c6c224664b694a5d8fd5b518e116016 Christian Glombek <lorbus@fedoraproject.org>
+    Add Packit config
+cf9bd6b53932335bbbf413b6d2db7ae74e9e7688 Jonas Dreßler <verdre@v0yd.nl>
+    Bump version to 48.mobile.0 and update CHANGELOG

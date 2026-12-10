@@ -1,0 +1,45 @@
+GNOME Mobile Debian amd64 build evidence
+
+native-resume3.log
+
+dpkg-source: info: building mutter using existing ./mutter_48.7.orig.tar.xz
+dpkg-source: info: building mutter in mutter_48.7-0+deb13u1+surface1.debian.tar.xz
+dpkg-source: info: building mutter in mutter_48.7-0+deb13u1+surface1.dsc
+dpkg-deb: building package 'libmutter-16-0-dbgsym' in '../libmutter-16-0-dbgsym_48.7-0+deb13u1+surface1_amd64.deb'.
+dpkg-deb: building package 'mutter-16-tests-dbgsym' in '../mutter-16-tests-dbgsym_48.7-0+deb13u1+surface1_amd64.deb'.
+dpkg-deb: building package 'mutter' in '../mutter_48.7-0+deb13u1+surface1_amd64.deb'.
+dpkg-deb: building package 'libmutter-test-16-dbgsym' in '../libmutter-test-16-dbgsym_48.7-0+deb13u1+surface1_amd64.deb'.
+dpkg-deb: building package 'mutter-common-bin-dbgsym' in '../mutter-common-bin-dbgsym_48.7-0+deb13u1+surface1_amd64.deb'.
+dpkg-deb: building package 'mutter-dbgsym' in '../mutter-dbgsym_48.7-0+deb13u1+surface1_amd64.deb'.
+dpkg-deb: building package 'mutter-common' in '../mutter-common_48.7-0+deb13u1+surface1_all.deb'.
+dpkg-deb: building package 'mutter-16-tests' in '../mutter-16-tests_48.7-0+deb13u1+surface1_amd64.deb'.
+dpkg-deb: building package 'mutter-common-bin' in '../mutter-common-bin_48.7-0+deb13u1+surface1_amd64.deb'.
+dpkg-deb: building package 'gir1.2-mutter-16' in '../gir1.2-mutter-16_48.7-0+deb13u1+surface1_amd64.deb'.
+dpkg-deb: building package 'libmutter-16-0' in '../libmutter-16-0_48.7-0+deb13u1+surface1_amd64.deb'.
+dpkg-deb: building package 'libmutter-16-dev' in '../libmutter-16-dev_48.7-0+deb13u1+surface1_amd64.deb'.
+dpkg-deb: building package 'libmutter-test-16' in '../libmutter-test-16_48.7-0+deb13u1+surface1_amd64.deb'.
+Setting up mutter-common (48.7-0+deb13u1+surface1) ...
+Setting up mutter-common-bin (48.7-0+deb13u1+surface1) ...
+Setting up libmutter-16-0:amd64 (48.7-0+deb13u1+surface1) ...
+Setting up gir1.2-mutter-16:amd64 (48.7-0+deb13u1+surface1) ...
+Setting up libmutter-16-dev:amd64 (48.7-0+deb13u1+surface1) ...
+Preparing gnome-shell 48.7-0+deb13u2+surface1
+dpkg-source: info: building gnome-shell using existing ./gnome-shell_48.7.orig.tar.xz
+dpkg-source: info: building gnome-shell in gnome-shell_48.7-0+deb13u2+surface1.debian.tar.xz
+dpkg-source: info: building gnome-shell in gnome-shell_48.7-0+deb13u2+surface1.dsc
+
+native-shell-retry.log
+
+Preparing gnome-shell 48.7-0+deb13u2+surface1
+dpkg-source: info: building gnome-shell using existing ./gnome-shell_48.7.orig.tar.xz
+dpkg-source: info: building gnome-shell in gnome-shell_48.7-0+deb13u2+surface1.debian.tar.xz
+dpkg-source: info: building gnome-shell in gnome-shell_48.7-0+deb13u2+surface1.dsc
+dpkg-deb: building package 'gnome-shell-extension-prefs' in '../gnome-shell-extension-prefs_48.7-0+deb13u2+surface1_amd64.deb'.
+dpkg-deb: building package 'gnome-shell-common' in '../gnome-shell-common_48.7-0+deb13u2+surface1_all.deb'.
+dpkg-deb: building package 'gnome-shell-dbgsym' in '../gnome-shell-dbgsym_48.7-0+deb13u2+surface1_amd64.deb'.
+dpkg-deb: building package 'gnome-shell' in '../gnome-shell_48.7-0+deb13u2+surface1_amd64.deb'.
+
+Mutter runtime symbols template: 64 new entries; zero stock entries removed.
+Mutter test library symbols template: 1 new entry; zero stock entries removed.
+GNOME Shell: 51 changed JavaScript modules and 178 OSK layout JSON files passed syntax validation.
+Debian APT indices: all 47 initially selected names were found. Final package 48, user-setup 1.107, was added to create the Live user.

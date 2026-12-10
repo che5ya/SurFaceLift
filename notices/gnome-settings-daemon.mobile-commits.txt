@@ -1,0 +1,14 @@
+bbc335a27e58dfa2f1c323002faa65fe94b9cc00 Carlos Garnacho <carlosg@gnome.org>
+    Revert "ci: Point to ci-templates fork with cbuild"
+34ee1fcb5fecb7237ba5f24878709f6b480bbe29 Philipp Kiemle <l10n@prly.mozmail.com>
+    Update German translation
+9e342142daf74e19fdc736beed19afd353c28016 Quentin PAGÈS <pages_quentin@hotmail.com>
+    Update Occitan translation
+6ebd0ec71bd4f755fd63b0570a73a98573b98c68 Jonas Dreßler <verdre@v0yd.nl>
+    Adapt README for gnome-shell-mobile
+377f421b560e83342438b75dcfec2a7a83c46d89 Jonas Dreßler <verdre@v0yd.nl>
+    power: Stop handling power button events and automatic backlight
+12e521c4bcaf6b5de571735d914e4acb62127377 Christian Glombek <lorbus@fedoraproject.org>
+    Add Packit config
+7dbef7eb2f73b6d838c37bcc1354ae1f629943d8 Jonas Dreßler <verdre@v0yd.nl>
+    Bump version to 48.mobile.0

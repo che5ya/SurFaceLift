@@ -1,0 +1,125 @@
+#!/usr/bin/env bash
+# SPDX-License-Identifier: GPL-2.0-or-later
+set -euo pipefail
+export LC_ALL=C TZ=UTC
+root=$(cd -- "$(dirname -- "$0")/.." && pwd)
+: "${BUILD_DIR:=$root/build}"
+: "${DEBIAN_POOL:=https://deb.debian.org/debian}"
+: "${PORT_REVISION:=1}"
+: "${PORT_DATE:=2026-12-10T00:00:00Z}"
+: "${DEB_BUILD_OPTIONS:=parallel=$(nproc)}"
+export DEB_BUILD_OPTIONS
+if [[ " $DEB_BUILD_OPTIONS " == *' nocheck '* ]]; then
+    export DEB_BUILD_PROFILES="${DEB_BUILD_PROFILES:+$DEB_BUILD_PROFILES }nocheck"
+fi
+case ${1:-all} in
+    all|mutter|gnome-shell) selection=${1:-all} ;;
+    *) echo "Usage: $0 [all|mutter|gnome-shell]" >&2; exit 2 ;;
+esac
+if [[ $(dpkg --print-architecture) != amd64 || $(. /etc/os-release; echo "$VERSION_CODENAME") != trixie || $EUID == 0 ]]; then
+    echo 'Run as an ordinary user with sudo in a disposable Debian 13 amd64 builder.' >&2
+    exit 2
+fi
+mkdir -p "$BUILD_DIR"/{cache,packages}
+BUILD_DIR=$(cd -- "$BUILD_DIR" && pwd)
+cache=$BUILD_DIR/cache
+export DEBFULLNAME='Surface GNOME Mobile Port' DEBEMAIL='surface-port@localhost'
+export SOURCE_DATE_EPOCH
+SOURCE_DATE_EPOCH=$(date -d "$PORT_DATE" +%s)
+
+download() {
+    local filename=$1 hash=$2 directory=$3
+    if [[ ! -f $cache/$filename ]]; then
+        local incoming
+        incoming=$(mktemp "$cache/$filename.incoming.XXXXXXXX")
+        if [[ -f $root/source-cache/$filename ]]; then
+            cp -- "$root/source-cache/$filename" "$incoming"
+        else
+            curl -fSL --retry 3 -o "$incoming" "$DEBIAN_POOL/$directory/$filename"
+        fi
+        printf '%s  %s\n' "$hash" "$incoming" | sha256sum --check
+        mv -- "$incoming" "$cache/$filename"
+    fi
+    (cd "$cache" && printf '%s  %s\n' "$hash" "$filename" | sha256sum --check)
+}
+
+while read -r name version upstream directory dsc_sha orig_sha debian_sha; do
+    [[ $selection == all || $selection == "$name" ]] || continue
+    newer=$(
+        apt-cache showsrc "$name" | awk -v package="$name" '
+            $1=="Package:" { source=$2 }
+            source==package && $1=="Version:" { print $2 }'
+    )
+    if [[ -z $newer ]]; then
+        echo 'Enable authenticated deb-src entries for trixie, trixie-updates and trixie-security and run apt update.' >&2
+        exit 1
+    fi
+    for candidate in $newer; do
+        if dpkg --compare-versions "$candidate" gt "$version"; then
+            echo "New Debian base $name $candidate. Refresh sources.lock and rebase before building." >&2
+            exit 1
+        fi
+    done
+
+    echo "Preparing $name $version+surface$PORT_REVISION"
+    dsc=${name}_${version}.dsc
+    orig=${name}_${upstream}.orig.tar.xz
+    download "$dsc" "$dsc_sha" "$directory"
+    download "$orig" "$orig_sha" "$directory"
+    download "${name}_${version}.debian.tar.xz" "$debian_sha" "$directory"
+
+    # Each invocation starts from a pristine source tree. Retain old attempts for inspection.
+    stage=$(mktemp -d "$BUILD_DIR/$name.XXXXXXXX")
+    ln -- "$cache/$orig" "$stage/$orig"
+    dpkg-source -x "$cache/$dsc" "$stage/source"
+    cd -- "$stage/source"
+    if [[ $name == gnome-shell ]]; then
+        mutter_base=$(awk '$1 == "mutter" { print $2 }' "$root/sources.lock")
+        mutter_port="$mutter_base+surface$PORT_REVISION"
+        sed -i "
+            s/libmutter-16-dev (>= 48.0)/libmutter-16-dev (= $mutter_port)/
+            s/gir1.2-mutter-16 (>= 48.0),/gir1.2-mutter-16 (= $mutter_port),\n         libmutter-16-0 (= $mutter_port),/
+        " debian/control
+    fi
+    if [[ -d $root/patches/$name/package ]]; then
+        cp -a "$root/patches/$name/package/." debian/
+    fi
+    if [[ -d $root/patches/$name/binary ]]; then
+        while IFS= read -r -d '' binary; do
+            dest=${binary#"$root/patches/$name/binary/"}
+            install -D -m 0644 "$binary" "$dest"
+            printf '%s\n' "$dest" >> debian/source/include-binaries
+        done < <(find "$root/patches/$name/binary" -type f -print0)
+    fi
+    install -D -m 0644 "$root/patches/$name/series.patch" debian/patches/surface-mobile.patch
+    printf '\nsurface-mobile.patch\n' >> debian/patches/series
+    QUILT_PATCHES=debian/patches quilt push -a
+    sed -i "/^Upstream-Name:/a Comment: Includes the GNOME Mobile 48 port. See the corresponding source and upstream history." debian/copyright
+    python3 - "$PORT_DATE" "$name" "$version+surface$PORT_REVISION" <<'PY'
+import email.utils
+from datetime import datetime
+from pathlib import Path
+import sys
+
+changelog = Path("debian/changelog")
+date = email.utils.format_datetime(datetime.fromisoformat(sys.argv[1].replace("Z", "+00:00")))
+name, version = sys.argv[2:]
+entry = f"""{name} ({version}) trixie; urgency=medium
+
+  * Port GNOME Mobile 48 changes to Debian Trixie for Surface Pro 1.
+
+ -- Surface GNOME Mobile Port <surface-port@localhost>  {date}
+
+"""
+changelog.write_text(entry + changelog.read_text())
+PY
+    dpkg-checkbuilddeps
+    dpkg-buildpackage -us -uc -F
+    install -m 0644 "$stage"/*.{deb,dsc,changes,buildinfo,tar.xz} "$BUILD_DIR/packages/"
+    # Provide patched headers to the next build without changing the host OS.
+    case $name in
+        mutter)
+            sudo apt-get install -y --no-install-recommends \
+                "$stage"/{mutter-common,mutter-common-bin,libmutter-16-0,libmutter-16-dev,gir1.2-mutter-16}_*+surface"${PORT_REVISION}"_*.deb ;;
+    esac
+done < "$root/sources.lock"
